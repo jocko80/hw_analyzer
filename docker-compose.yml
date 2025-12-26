@@ -1,0 +1,12 @@
+# docker-compose.yml
+# docker-compose.yml
+version: '3.8'
+
+services:
+  app:
+    build: .
+    volumes:
+      - ./data:/app/data
+    command: python main.py
+    # ports:
+    #   - "8000:8000"

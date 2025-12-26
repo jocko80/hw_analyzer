@@ -1,0 +1,40 @@
+# main.py
+from core.loader import load_hardware_data
+from core.exporter import export_data
+from core.enricher import enrich_hardware_data
+from core.vendor_db import VendorDB
+from config import INPUT_FILE, OUTPUT_DIR, OUTPUT_BASE
+import logging
+
+logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+
+
+def main():
+    logger = logging.getLogger("main")
+
+    try:
+        # Инициализация
+        vendor_db = VendorDB()
+        vendor_db.ensure_up_to_date()
+
+        # Загрузка
+        sheets = load_hardware_data(INPUT_FILE)
+
+        # Обогащение
+        enriched_sheets = {}
+        for name, df in sheets.items():
+            enriched_df = enrich_hardware_data(df, vendor_db)
+            enriched_sheets[name] = enriched_df
+
+        # Экспорт
+        export_data(enriched_sheets, OUTPUT_DIR, OUTPUT_BASE)
+
+        logger.info("✅ Анализ завершён успешно.")
+
+    except Exception as e:
+        logger.error(f"❌ Ошибка: {e}")
+        raise
+
+
+if __name__ == "__main__":
+    main()
