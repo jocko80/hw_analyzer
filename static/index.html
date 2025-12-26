@@ -1,0 +1,85 @@
+<!-- static/index.html -->
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Hardware Analyzer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+
+    .btn {
+      background: #007BFF;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    #result {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f8f9fa;
+      border: 1px solid #ddd;
+    }
+
+    .error {
+      color: red;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>📄 Hardware Analyzer</h1>
+  <p>Загрузите файл .ods или .xlsx для определения вендора по MAC.</p>
+
+  <form id="uploadForm">
+    <input type="file" name="file" accept=".ods,.xlsx,.xls" required />
+    <button type="submit" class="btn">Выполнить</button>
+  </form>
+  <div id="result" style="display: none;"></div>
+
+  <script>
+    document.getElementById("uploadForm").onsubmit = async (e) => {
+      e.preventDefault();
+      const formData = new FormData(e.target);
+      const resultDiv = document.getElementById("result");
+      resultDiv.style.display = "block";
+
+      try {
+        // Убедимся, что URL содержит ?format=html
+        const response = await fetch("/enrich/?format=html", {
+          method: "POST",
+          body: formData,
+        });
+
+        console.log("Status:", response.status);
+        console.log("Content-Type:", response.headers.get("content-type"));
+
+        if (response.ok) {
+          const contentType = response.headers.get("content-type");
+          if (contentType && contentType.includes("text/html")) {
+            const html = await response.text();
+            resultDiv.innerHTML = html;
+          } else {
+            const data = await response.json();
+            resultDiv.innerText = "❌ Сервер вернул JSON: " + JSON.stringify(data, null, 2);
+          }
+        } else {
+          const data = await response.json();
+          resultDiv.innerText = "❌ Ошибка: " + data.detail;
+        }
+      } catch (err) {
+        resultDiv.innerText = "❌ Сетевая ошибка: " + err.message;
+      }
+    };
+  </script>
+</body>
+
+</html>

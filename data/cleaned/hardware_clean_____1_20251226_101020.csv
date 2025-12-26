@@ -1,0 +1,141 @@
+mac,ip,mac_valid,vendor,ip_valid
+00:1e:4a:00:00:01,192.168.1.1,True,"Cisco Systems, Inc",True
+b8:27:eb:01:02:03,192.168.1.100,True,Raspberry Pi Foundation,True
+invalid_mac,999.999.999,False,unknown,False
+00:c0:f6:63:1e:cb,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:fd,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:12:09,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:12:07,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:f4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:fc,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:10:1f,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:ee,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:eb,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f2,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:d4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f5,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:d0,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:e3,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f6,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:ce,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:df,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c5,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c6,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:b6,,True,CELAN TECHNOLOGY INC.,False
+00:1c:f9:e6:6c:80,,True,"Cisco Systems, Inc",False
+e8:28:c1:47:24:80,,True,Eltex Enterprise Ltd.,False
+e8:28:c1:64:8c:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:df:c0,,True,Eltex Enterprise Ltd.,False
+e8:28:c1:34:58:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:cb:92:40,,True,Eltex Enterprise Ltd.,False
+,,False,unknown,False
+e0:d9:e3:cb:9a:80,,True,Eltex Enterprise Ltd.,False
+e0d9e3f50580,,True,Eltex Enterprise Ltd.,False
+3c:61:04:fb:9c:01,,True,Juniper Networks,False
+40:b4:f0:b6:fa:80,,True,Juniper Networks,False
+3c:94:d5:48:2f:c0,,True,Juniper Networks,False
+3c:94:d5:4f:c9:00,,True,Juniper Networks,False
+3c:94:d5:4f:ad:80,,True,Juniper Networks,False
+3c:94:d5:4e:d4:40,,True,Juniper Networks,False
+3c:94:d5:4e:e2:c0,,True,Juniper Networks,False
+e0:d9:e3:cb:8e:40,,True,Eltex Enterprise Ltd.,False
+00:21:56:5e:36:41,,True,"Cisco Systems, Inc",False
+e0:d9:e3:f4:b1:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:91:c0,,True,Eltex Enterprise Ltd.,False
+d4:04:ff:cb:71:20,,True,Juniper Networks,False
+c0:03:80:0e:30:00,,True,Juniper Networks,False
+e0:d9:e3:ae:c5:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a1:09:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:с2:40,,False,unknown,False
+e0:d9:e3:c4:с6:с0,,False,unknown,False
+e0:d9:e3:c5:05:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:8f:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:1f:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:e9:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:cd:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:ca:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:10:c0,,True,Eltex Enterprise Ltd.,False
+??,,False,unknown,False
+e0:d9:e3:a3:5c:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f2:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:a4:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:ca:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:85:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:e6:97:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b8:32:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:f0:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:23:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:09:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:ec:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ed:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a8:76:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a8:67:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ec:9b:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:6b:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a6:8d:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a6:9b:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a7:08:40,,True,Eltex Enterprise Ltd.,False
+a8-f9-4b-9b-49-40,,True,Eltex Enterprise Ltd.,False
+a8-f9-4b-9b-67-c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:9c:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:85:20:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:a5:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:9b:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:37:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:6d:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a7:4b:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:8c:33:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:8c:77:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:a1:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:f0:ed:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ee:20:00,,True,Eltex Enterprise Ltd.,False
+e4:5a:d4:2d:e5:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:35:fc:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ec:8c:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:e9:5b:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:fe:bf:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ea:75:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:32:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:35:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:20:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:1a:0c,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:30:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:77:80,,True,Eltex Enterprise Ltd.,False
+,,False,unknown,False
+a8:f9:4b:2f:fa:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a9:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a8:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:b4:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:84:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:f4:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:fb:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:e6:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:fc:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:ec:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:8e:40,,True,Eltex Enterprise Ltd.,False
+,,False,unknown,False
+e0:d9:e3:a3:bb:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a3:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:8f:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:70:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b3:0f:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:4a:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:be:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:29:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ee:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f0:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ce:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:fe:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:d2:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:e0:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f0:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:a2:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:fa:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0a:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:af:58:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ed:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f5:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:08:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0d:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0d:80,,True,Eltex Enterprise Ltd.,False
