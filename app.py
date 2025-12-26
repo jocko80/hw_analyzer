@@ -16,11 +16,13 @@ from config import OUTPUT_DIR, OUTPUT_BASE
 st.set_page_config(page_title="Hardware Analyzer", layout="wide")
 st.title("📄 Hardware Analyzer")
 
+
 # Инициализация базы вендоров
 @st.cache_resource
 def get_vendor_db():
     vendor_db = VendorDB()
     return vendor_db
+
 
 vendor_db = get_vendor_db()
 
@@ -34,7 +36,7 @@ if not Path(vendor_db.lookup.cache_path).exists():
 uploaded_file = st.file_uploader(
     "Загрузите файл .ods, .xlsx или .xls",
     type=["ods", "xlsx", "xls"],
-    help="Поддерживаются: OpenDocument (.ods), Excel (.xlsx, .xls)"
+    help="Поддерживаются: OpenDocument (.ods), Excel (.xlsx, .xls)",
 )
 
 if uploaded_file:
@@ -85,13 +87,21 @@ if uploaded_file:
             search_mac = st.text_input(
                 f"🔍 Поиск по MAC-адресу ({sheet_name})",
                 key=f"search_{sheet_name}",
-                placeholder="Введите часть MAC (например, aa:bb:cc, aabbcc, 00-1A-2B)"
+                placeholder="Введите часть MAC (например, aa:bb:cc, aabbcc, 00-1A-2B)",
             )
 
             if search_mac:
                 # Убираем разделители и ищем частично
-                clean_search = search_mac.strip().replace(":", "").replace("-", "").lower()
-                mask = filtered_df["mac"].str.replace(":", "", regex=False).str.replace("-", "", regex=False).str.lower().str.contains(clean_search, na=False)
+                clean_search = (
+                    search_mac.strip().replace(":", "").replace("-", "").lower()
+                )
+                mask = (
+                    filtered_df["mac"]
+                    .str.replace(":", "", regex=False)
+                    .str.replace("-", "", regex=False)
+                    .str.lower()
+                    .str.contains(clean_search, na=False)
+                )
                 filtered_df = filtered_df[mask]
                 if len(filtered_df) > 0:
                     st.info(f"✅ Найдено: {len(filtered_df)} строк")
@@ -109,13 +119,14 @@ if uploaded_file:
             # График: топ-10 вендоров (только если есть vendor и данные)
             if "vendor" in df.columns and len(filtered_df) > 0:
                 st.caption("Топ-10 вендоров (в отфильтрованных данных)")
-                top_vendors = filtered_df["vendor"].value_counts().head(10)
+                # top_vendors = filtered_df["vendor"].value_counts().head(10)
+                top_vendors = filtered_df["vendor"].value_counts()
                 st.bar_chart(top_vendors)
 
             # Кнопка: скачать отфильтрованные данные
             @st.cache_data
             def convert_df(_df):
-                return _df.to_csv(index=False).encode('utf-8')
+                return _df.to_csv(index=False).encode("utf-8")
 
             csv = convert_df(filtered_df)
             download_label = f"📥 Скачать отфильтрованные данные ({sheet_name}.csv)"
@@ -124,7 +135,7 @@ if uploaded_file:
                 data=csv,
                 file_name=f"{sheet_name}_filtered.csv",
                 mime="text/csv",
-                key=f"download_{sheet_name}"
+                key=f"download_{sheet_name}",
             )
 
         # 5. Статистика в боковой панели
@@ -134,7 +145,10 @@ if uploaded_file:
         st.sidebar.write(f"**Обработано листов**: {len(enriched_sheets)}")
 
         # Подсчёт уникальных вендоров
-        all_vendors = pd.concat([df["vendor"] for df in enriched_sheets.values() if "vendor" in df.columns], ignore_index=True)
+        all_vendors = pd.concat(
+            [df["vendor"] for df in enriched_sheets.values() if "vendor" in df.columns],
+            ignore_index=True,
+        )
         unique_vendors = all_vendors.nunique()
         st.sidebar.write(f"**Уникальных вендоров**: {unique_vendors}")
 
@@ -148,4 +162,6 @@ if uploaded_file:
 
 # Подвал
 st.markdown("---")
-st.caption("🛠️ Hardware Analyzer | Built with Streamlit | Использует твою FastAPI-логику")
+st.caption(
+    "🛠️ Hardware Analyzer | Built with Streamlit | Использует твою FastAPI-логику"
+)
