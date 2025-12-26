@@ -1,4 +1,0 @@
-mac,ip,mac_valid,vendor,ip_valid
-00:1e:4a:00:00:01,192.168.1.1,True,"Cisco Systems, Inc",True
-b8:27:eb:01:02:03,192.168.1.100,True,Raspberry Pi Foundation,True
-invalid_mac,999.999.999,False,unknown,False

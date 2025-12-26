@@ -1,0 +1,1409 @@
+mac,ip,mac_valid,vendor,ip_valid
+00:c0:f6:63:1e:cb,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:fd,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:12:09,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:12:07,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:f4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:fc,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:10:1f,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:ee,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:eb,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f2,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:d4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f5,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:d0,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:e3,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f6,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:ce,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:df,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c5,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c6,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:b6,,True,CELAN TECHNOLOGY INC.,False
+00:1c:f9:e6:6c:80,,True,"Cisco Systems, Inc",False
+e8:28:c1:47:24:80,,True,Eltex Enterprise Ltd.,False
+e8:28:c1:64:8c:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:df:c0,,True,Eltex Enterprise Ltd.,False
+e8:28:c1:34:58:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:cb:92:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:cb:9a:80,,True,Eltex Enterprise Ltd.,False
+e0d9e3f50580,,True,Eltex Enterprise Ltd.,False
+3c:61:04:fb:9c:01,,True,Juniper Networks,False
+40:b4:f0:b6:fa:80,,True,Juniper Networks,False
+3c:94:d5:48:2f:c0,,True,Juniper Networks,False
+3c:94:d5:4f:c9:00,,True,Juniper Networks,False
+3c:94:d5:4f:ad:80,,True,Juniper Networks,False
+3c:94:d5:4e:d4:40,,True,Juniper Networks,False
+3c:94:d5:4e:e2:c0,,True,Juniper Networks,False
+e0:d9:e3:cb:8e:40,,True,Eltex Enterprise Ltd.,False
+00:21:56:5e:36:41,,True,"Cisco Systems, Inc",False
+e0:d9:e3:f4:b1:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:91:c0,,True,Eltex Enterprise Ltd.,False
+d4:04:ff:cb:71:20,,True,Juniper Networks,False
+c0:03:80:0e:30:00,,True,Juniper Networks,False
+e0:d9:e3:ae:c5:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a1:09:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:с2:40,,False,unknown,False
+e0:d9:e3:c4:с6:с0,,False,unknown,False
+e0:d9:e3:c5:05:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:8f:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:1f:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:e9:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:cd:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:ca:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:10:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:5c:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f2:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:a4:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:ca:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:85:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:e6:97:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b8:32:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:f0:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:23:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:09:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:ec:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ed:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a8:76:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a8:67:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ec:9b:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:6b:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a6:8d:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a6:9b:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a7:08:40,,True,Eltex Enterprise Ltd.,False
+a8-f9-4b-9b-49-40,,True,Eltex Enterprise Ltd.,False
+a8-f9-4b-9b-67-c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:9c:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:85:20:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:a5:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:9b:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:37:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:6d:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a7:4b:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:8c:33:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:8c:77:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:a1:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:f0:ed:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ee:20:00,,True,Eltex Enterprise Ltd.,False
+e4:5a:d4:2d:e5:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:35:fc:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ec:8c:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:e9:5b:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:fe:bf:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ea:75:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:32:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:35:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:20:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:1a:0c,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:30:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:77:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:fa:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a9:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a8:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:b4:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:84:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:f4:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:fb:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:e6:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:fc:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:ec:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:8e:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:bb:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a3:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:8f:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:70:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b3:0f:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:4a:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:be:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:29:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ee:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f0:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ce:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:fe:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:d2:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:e0:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f0:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:a2:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:fa:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0a:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:af:58:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ed:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f5:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:08:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0d:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0d:80,,True,Eltex Enterprise Ltd.,False
+00:0d:54:21:9b:00,,True,3Com Ltd,False
+00:0b:ac:25:33:00,,True,3Com Ltd,False
+00:0f:cb:a1:98:99,,True,3Com Ltd,False
+00-24-73-a3-1a-80,,True,3COM EUROPE LTD,False
+00:30:84:b9:c5:4f,,True,ALLIED TELESYN INTERNAIONAL,False
+d0:7e:28:97:ed:5d,,True,Hewlett Packard,False
+d0:7e:28:98:57:b3,,True,Hewlett Packard,False
+cc:3e:5f:03:f4:8c,,True,Hewlett Packard,False
+cc:3e:5f:06:78:9c,,True,Hewlett Packard,False
+00:30:84:ff:7f:40,,True,ALLIED TELESYN INTERNAIONAL,False
+00:30:84:ff:a3:40,,True,ALLIED TELESYN INTERNAIONAL,False
+00:30:84:ff:80:80,,True,ALLIED TELESYN INTERNAIONAL,False
+d0:7e:28:1a:69:4e,,True,Hewlett Packard,False
+d0:7e:28:4a:de:6a,,True,Hewlett Packard,False
+d0:7e:28:1a:71:3a,,True,Hewlett Packard,False
+d0:7e:28:1a:6a:1e,,True,Hewlett Packard,False
+d0:7e:28:1a:63:b8,,True,Hewlett Packard,False
+d0:7e:28:24:b0:3a,,True,Hewlett Packard,False
+d0:7e:28:4a:cb:21,,True,Hewlett Packard,False
+d0:7e:28:1d:e5:5f,,True,Hewlett Packard,False
+d0:7e:28:98:0b:a1,,True,Hewlett Packard,False
+d0:7e:28:1a:68:cc,,True,Hewlett Packard,False
+d0:7e:28:24:b2:ec,,True,Hewlett Packard,False
+d0:7e:28:50:89:14,,True,Hewlett Packard,False
+d0:7e:28:4b:0e:e2,,True,Hewlett Packard,False
+d0:7e:28:d9:f9:12,,True,Hewlett Packard,False
+d0:7e:28:e6:f7:06,,True,Hewlett Packard,False
+d0:7e:28:e6:9b:84,,True,Hewlett Packard,False
+d0:7e:28:8d:9b:85,,True,Hewlett Packard,False
+d0:7e:28:8d:a6:f5,,True,Hewlett Packard,False
+d0:7e:28:8d:a4:d3,,True,Hewlett Packard,False
+d0:7e:28:8d:ca:b5,,True,Hewlett Packard,False
+d0:7e:28:8d:92:47,,True,Hewlett Packard,False
+d0:7e:28:24:81:2d,,True,Hewlett Packard,False
+d0:7e:28:1d:c4:cb,,True,Hewlett Packard,False
+d0:7e:28:24:a1:c1,,True,Hewlett Packard,False
+cc:3e:5f:03:e5:46,,True,Hewlett Packard,False
+d0:7e:28:da:21:da,,True,Hewlett Packard,False
+d0:7e:28:98:40:a5,,True,Hewlett Packard,False
+d0:7e:28:98:04:ed,,True,Hewlett Packard,False
+cc:3e:5f:04:b1:ac,,True,Hewlett Packard,False
+cc:3e:5f:03:ee:d6,,True,Hewlett Packard,False
+d0:7e:28:a2:e5:c0,,True,Hewlett Packard,False
+d0:7e:28:a2:e4:fd,,True,Hewlett Packard,False
+d0:7e:28:9d:f6:e4,,True,Hewlett Packard,False
+d0:7e:28:9e:02:e7,,True,Hewlett Packard,False
+d0:7e:28:1a:6b:f2,,True,Hewlett Packard,False
+d0:7e:28:a2:db:8e,,True,Hewlett Packard,False
+cc:3e:5f:b1:38:d2,,True,Hewlett Packard,False
+d0:7e:28:c3:ed:11,,True,Hewlett Packard,False
+d0:7e:28:8b:52:f3,,True,Hewlett Packard,False
+20:fd:f1:52:86:b8,,True,3COM EUROPE LTD,False
+00:1e:c1:8d:36:c0,,True,3COM EUROPE LTD,False
+00:1e:c1:28:d5:c0,,True,3COM EUROPE LTD,False
+00:1e:c1:28:e5:60,,True,3COM EUROPE LTD,False
+00:1e:c1:28:d4:00,,True,3COM EUROPE LTD,False
+00:1e:c1:28:d5:a0,,True,3COM EUROPE LTD,False
+00:1e:c1:8d:45:e0,,True,3COM EUROPE LTD,False
+00:1e:c1:8d:45:20,,True,3COM EUROPE LTD,False
+00:1e:c1:8d:45:00,,True,3COM EUROPE LTD,False
+00:1e:c1:28:e7:e0,,True,3COM EUROPE LTD,False
+44:31:92:50:26:79,,True,Hewlett Packard,False
+00:22:57:41:2d:80,,True,3COM EUROPE LTD,False
+00:22:57:9f:3a:40,,True,3COM EUROPE LTD,False
+00:22:57:9f:0b:c0,,True,3COM EUROPE LTD,False
+00:22:57:9f:18:c0,,True,3COM EUROPE LTD,False
+00:22:57:e7:53:00,,True,3COM EUROPE LTD,False
+00:22:57:9f:18:00,,True,3COM EUROPE LTD,False
+00:22:57:e7:54:60,,True,3COM EUROPE LTD,False
+00:22:57:e7:52:a0,,True,3COM EUROPE LTD,False
+00:22:57:41:1e:e0,,True,3COM EUROPE LTD,False
+00:24:73:27:14:20,,True,3COM EUROPE LTD,False
+00:24:73:26:95:e0,,True,3COM EUROPE LTD,False
+00:22:57:9f:18:80,,True,3COM EUROPE LTD,False
+20:fd:f1:ee:d7:6b,,True,3COM EUROPE LTD,False
+d0:7e:28:1a:56:58,,True,Hewlett Packard,False
+d0:7e:28:8b:8e:ec,,True,Hewlett Packard,False
+00:22:57:fb:43:ac,,True,3COM EUROPE LTD,False
+00:22:57:fb:26:7f,,True,3COM EUROPE LTD,False
+00:1e:c1:e1:eb:5a,,True,3COM EUROPE LTD,False
+00:1e:c1:e1:c6:96,,True,3COM EUROPE LTD,False
+40:01:c6:7a:ec:be,,True,3COM EUROPE LTD,False
+40:01:c6:7a:f2:a2,,True,3COM EUROPE LTD,False
+40:01:c6:7a:90:4e,,True,3COM EUROPE LTD,False
+40:01:c6:79:1c:57,,True,3COM EUROPE LTD,False
+40:01:c6:75:d8:12,,True,3COM EUROPE LTD,False
+40:01:c6:75:fa:9a,,True,3COM EUROPE LTD,False
+40:01:c6:3e:0d:48,,True,3COM EUROPE LTD,False
+40:01:c6:73:9b:41,,True,3COM EUROPE LTD,False
+40:01:c6:76:0a:58,,True,3COM EUROPE LTD,False
+40:01:c6:e6:b3:ab,,True,3COM EUROPE LTD,False
+40:01:c6:e6:b8:73,,True,3COM EUROPE LTD,False
+00:22:57:fb:0d:9d,,True,3COM EUROPE LTD,False
+40:01:c6:3f:73:f2,,True,3COM EUROPE LTD,False
+20:fd:f1:07:3f:07,,True,3COM EUROPE LTD,False
+40:01:c6:cd:a4:17,,True,3COM EUROPE LTD,False
+20:fd:f1:07:6a:e7,,True,3COM EUROPE LTD,False
+20:fd:f1:07:22:97,,True,3COM EUROPE LTD,False
+20:fd:f1:8a:a9:5b,,True,3COM EUROPE LTD,False
+40:01:c6:7a:3f:11,,True,3COM EUROPE LTD,False
+40:01:c6:9c:b3:bd,,True,3COM EUROPE LTD,False
+20:fd:f1:09:0a:7f,,True,3COM EUROPE LTD,False
+40:01:c6:9c:fa:ef,,True,3COM EUROPE LTD,False
+40:01:c6:b7:a9:4e,,True,3COM EUROPE LTD,False
+20:fd:f1:1f:f7:02,,True,3COM EUROPE LTD,False
+20:fd:f1:1f:e9:9a,,True,3COM EUROPE LTD,False
+20:fd:f1:20:15:12,,True,3COM EUROPE LTD,False
+20:fd:f1:1f:f4:e0,,True,3COM EUROPE LTD,False
+40:01:c6:9c:e6:1d,,True,3COM EUROPE LTD,False
+40:01:c6:9c:b9:bb,,True,3COM EUROPE LTD,False
+40:01:c6:9c:dc:c5,,True,3COM EUROPE LTD,False
+40:01:c6:9c:f9:01,,True,3COM EUROPE LTD,False
+40:01:c6:9c:ba:71,,True,3COM EUROPE LTD,False
+40:01:c6:9b:0c:59,,True,3COM EUROPE LTD,False
+40:01:c6:e8:3e:6e,,True,3COM EUROPE LTD,False
+40:01:c6:e9:38:75,,True,3COM EUROPE LTD,False
+20:fd:f1:6d:91:7a,,True,3COM EUROPE LTD,False
+20:fd:f1:24:7f:55,,True,3COM EUROPE LTD,False
+40:01:c6:b8:64:48,,True,3COM EUROPE LTD,False
+20:fd:f1:6d:5d:7a,,True,3COM EUROPE LTD,False
+20:fd:f1:6d:7f:80,,True,3COM EUROPE LTD,False
+20:fd:f1:6d:78:b2,,True,3COM EUROPE LTD,False
+20:fd:f1:6d:ae:a0,,True,3COM EUROPE LTD,False
+40:01:c6:9c:e3:c7,,True,3COM EUROPE LTD,False
+20:fd:gs:52:83:5e,,False,unknown,False
+20:fd:f1:52:85:e8,,True,3COM EUROPE LTD,False
+20:fd:f1:52:ba:1c,,True,3COM EUROPE LTD,False
+20:fd:f1:55:30:3d,,True,3COM EUROPE LTD,False
+20:fd:f1:52:c2:56,,True,3COM EUROPE LTD,False
+20:fd:f1:52:86:6a,,True,3COM EUROPE LTD,False
+20:fd:f1:52:c2:d8,,True,3COM EUROPE LTD,False
+20:fd:f1:52:83:92,,True,3COM EUROPE LTD,False
+20:fd:f1:52:b6:8e,,True,3COM EUROPE LTD,False
+20:fd:f1:52:c3:26,,True,3COM EUROPE LTD,False
+20:fd:f1:53:f0:0e,,True,3COM EUROPE LTD,False
+20:fd:f1:9e:af:65,,True,3COM EUROPE LTD,False
+20:fd:f1:9e:cd:87,,True,3COM EUROPE LTD,False
+20:fd:f1:99:3c:7a,,True,3COM EUROPE LTD,False
+20:fd:f1:0a:c2:1b,,True,3COM EUROPE LTD,False
+20:fd:f1:9e:d6:23,,True,3COM EUROPE LTD,False
+20:fd:f1:53:f6:b2,,True,3COM EUROPE LTD,False
+20:fd:f1:55:a2:75,,True,3COM EUROPE LTD,False
+20:fd:f1:9b:17:de,,True,3COM EUROPE LTD,False
+20:fd:f1:99:3a:3e,,True,3COM EUROPE LTD,False
+20:fd:f1:9b:64:ae,,True,3COM EUROPE LTD,False
+20:fd:f1:1e:3b:db,,True,3COM EUROPE LTD,False
+20:fd:f1:9b:08:a2,,True,3COM EUROPE LTD,False
+20:fd:f1:9b:04:44,,True,3COM EUROPE LTD,False
+20:fd:f1:52:b4:ee,,True,3COM EUROPE LTD,False
+20:fd:f1:52:9f:4c,,True,3COM EUROPE LTD,False
+20:fd:f1:d1:03:4a,,True,3COM EUROPE LTD,False
+20:fd:f1:9e:c4:77,,True,3COM EUROPE LTD,False
+20:fd:f1:da:63:e8,,True,3COM EUROPE LTD,False
+20:fd:f1:d0:55:f8,,True,3COM EUROPE LTD,False
+20:fd:f1:d4:d6:2b,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:1f:71,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:47:a9,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:65:1d,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:d9:27,,True,3COM EUROPE LTD,False
+20:fd:f1:cf:8d:5e,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:4c:07,,True,3COM EUROPE LTD,False
+20:fd:f1:da:0e:68,,True,3COM EUROPE LTD,False
+20:fd:f1:da:39:b4,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:73:d7,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:d7:d5,,True,3COM EUROPE LTD,False
+20:fd:f1:d9:ca:ce,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:9d:6f,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:70:b1,,True,3COM EUROPE LTD,False
+20:fd:f1:db:e4:b2,,True,3COM EUROPE LTD,False
+20:fd:f1:da:10:22,,True,3COM EUROPE LTD,False
+20:fd:f1:ee:cc:ff,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:50:e7,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:a9:37,,True,3COM EUROPE LTD,False
+20:fd:f1:22:f6:90,,True,3COM EUROPE LTD,False
+20:fd:f1:cf:55:b6,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:1b:fd,,True,3COM EUROPE LTD,False
+b8:af:67:19:5a:c8,,True,Hewlett Packard,False
+b8:af:67:19:58:20,,True,Hewlett Packard,False
+b8:af:67:1c:e9:a2,,True,Hewlett Packard,False
+b8:af:67:1a:d9:d6,,True,Hewlett Packard,False
+20:fd:f1:cf:5f:5c,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:a7:2f,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:8a:37,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:c7:af,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:53:23,,True,3COM EUROPE LTD,False
+b8:af:67:3e:81:84,,True,Hewlett Packard,False
+b8:af:67:1b:90:e6,,True,Hewlett Packard,False
+b8:af:67:1b:94:c0,,True,Hewlett Packard,False
+b8:af:67:1a:ea:d4,,True,Hewlett Packard,False
+b8:af:67:3f:1d:36,,True,Hewlett Packard,False
+b8:af:67:3e:83:c0,,True,Hewlett Packard,False
+b8:af:67:3e:b2:10,,True,Hewlett Packard,False
+b8:af:67:3e:f5:b4,,True,Hewlett Packard,False
+20:fd:f1:ea:a7:63,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:6a:17,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:d9:41,,True,3COM EUROPE LTD,False
+20:fd:f1:cf:5c:6a,,True,3COM EUROPE LTD,False
+20:fd:f1:ea:8f:65,,True,3COM EUROPE LTD,False
+20:fd:f1:f1:0f:bb,,True,3COM EUROPE LTD,False
+20:fd:f1:f1:0a:73,,True,3COM EUROPE LTD,False
+20:fd:f1:f0:f5:d5,,True,3COM EUROPE LTD,False
+b8:af:67:3e:e8:b4,,True,Hewlett Packard,False
+b8:af:67:c6:6b:02,,True,Hewlett Packard,False
+20:fd:f1:f0:d6:f5,,True,3COM EUROPE LTD,False
+b8:af:67:c7:e4:97,,True,Hewlett Packard,False
+20:fd:f1:f0:ee:37,,True,3COM EUROPE LTD,False
+20:fd:f1:f0:f2:fd,,True,3COM EUROPE LTD,False
+b8:af:67:c6:c1:40,,True,Hewlett Packard,False
+b8:af:67:c6:c9:f0,,True,Hewlett Packard,False
+20:fd:f1:f1:0c:c9,,True,3COM EUROPE LTD,False
+b8:af:67:c6:60:1e,,True,Hewlett Packard,False
+d0:7e:28:10:44:d0,,True,Hewlett Packard,False
+20:fd:f1:f0:f7:0d,,True,3COM EUROPE LTD,False
+d0:7e:28:10:47:06,,True,Hewlett Packard,False
+b8:af:67:ce:f0:c9,,True,Hewlett Packard,False
+20:fd:f1:f1:10:71,,True,3COM EUROPE LTD,False
+20:fd:f1:f1:od:7f,,False,unknown,False
+b8:af:67:ce:ee:be,,True,Hewlett Packard,False
+d0:7e:28:10:5a:90,,True,Hewlett Packard,False
+d0:7e:28:10:60:a8,,True,Hewlett Packard,False
+d0:7e:28:1d:be:ec,,True,Hewlett Packard,False
+d0:7e:28:10:65:a2,,True,Hewlett Packard,False
+d0:7e:28:10:5a:c4,,True,Hewlett Packard,False
+b8:af:67:ce:dc:b2,,True,Hewlett Packard,False
+20:fd:f1:f1:11:a9,,True,3COM EUROPE LTD,False
+d0:7e:28:00:79:60,,True,Hewlett Packard,False
+d0:7e:28:1a:6e:ca,,True,Hewlett Packard,False
+d0:7e:28:1a:69:ea,,True,Hewlett Packard,False
+b8:af:67:ce:f2:68,,True,Hewlett Packard,False
+d07e-281a-70ec,,True,Hewlett Packard,False
+d0:7e:28:1a:68,,False,unknown,False
+d0:7e:28:1d:87:20,,True,Hewlett Packard,False
+d0:7e:28:00:73:7e,,True,Hewlett Packard,False
+b8:af:67:96:af:c6,,True,Hewlett Packard,False
+d0:7e:28:4b:ce:d4,,True,Hewlett Packard,False
+d0:7e:28:49:8a:1a,,True,Hewlett Packard,False
+d0:7e:28:49:91:20,,True,Hewlett Packard,False
+20:fd:f1:ea:b9:91,,True,3COM EUROPE LTD,False
+d0:7e:28:1d:ad:f1,,True,Hewlett Packard,False
+d0:7e:28:88:4e:1d,,True,Hewlett Packard,False
+00:22:57:fb:0d:9d,,True,3COM EUROPE LTD,False
+d0:7e:28:4a:e1:79,,True,Hewlett Packard,False
+d0:7e:28:52:44:ee,,True,Hewlett Packard,False
+d0:7e:28:16:e4:48,,True,Hewlett Packard,False
+b8:af:67:96:a5:c1,,True,Hewlett Packard,False
+b8:af:67:96:aa:63,,True,Hewlett Packard,False
+d0:7e:28:52:3f:f5,,True,Hewlett Packard,False
+d0:7e:28:01:de:14,,True,Hewlett Packard,False
+d0:7e:28:4a:d8:70,,True,Hewlett Packard,False
+d0:7e:28:52:41:12,,True,Hewlett Packard,False
+d0:7e:28:52:47:78,,True,Hewlett Packard,False
+44:31:92:11:f5:68,,True,Hewlett Packard,False
+cc:3e:5f:23:fb:d8,,True,Hewlett Packard,False
+b8:af:67:ce:e2:32,,True,Hewlett Packard,False
+d0:7e:28:1d:ee:83,,True,Hewlett Packard,False
+00:22:57:41:19:220,,False,unknown,False
+d0:7e:28:aa:c9:3c,,True,Hewlett Packard,False
+d0:7e:28:aa:d8:87,,True,Hewlett Packard,False
+d0:7e:28:9d:e9:6a,,True,Hewlett Packard,False
+d0:7e:28:aa:e1:60,,True,Hewlett Packard,False
+d0:7e:28:aa:c2:34,,True,Hewlett Packard,False
+d0:7e:28:aa:cc:c0,,True,Hewlett Packard,False
+d0:7e:28:a2:e4:44,,True,Hewlett Packard,False
+d0:7e:28:a2:d2:2b,,True,Hewlett Packard,False
+d0:7e:28:a2:d9:45,,True,Hewlett Packard,False
+d0:7e:28:a2:db:61,,True,Hewlett Packard,False
+d0:7e:28:8e:48:99,,True,Hewlett Packard,False
+d0:7e:28:98:25:53,,True,Hewlett Packard,False
+d0:7e:28:98:2c:f1,,True,Hewlett Packard,False
+d0:7e:28:98:1e:37,,True,Hewlett Packard,False
+d0:7e:28:98:4d:bf,,True,Hewlett Packard,False
+d0:7e:28:e6:e7:e2,,True,Hewlett Packard,False
+d0:7e:28:e6:c2:b2,,True,Hewlett Packard,False
+cc:3e:5f:04:2a:78,,True,Hewlett Packard,False
+cc:3e:5f:06:75:f4,,True,Hewlett Packard,False
+cc:3e:5f:03:da:62,,True,Hewlett Packard,False
+cc:3e:5f:83:0c:51,,True,Hewlett Packard,False
+cc:3e:5f:82:b3:71,,True,Hewlett Packard,False
+cc:3e:5f:7f:7a:51,,True,Hewlett Packard,False
+d0:7e:28:98:72:cb,,True,Hewlett Packard,False
+cc:3e:5f:8d:fe:bb,,True,Hewlett Packard,False
+cc:3e:5f:8d:fd:ef,,True,Hewlett Packard,False
+cc:3e:5f:87:fc:b1,,True,Hewlett Packard,False
+cc:3e:5f:d8:f6:90,,True,Hewlett Packard,False
+cc:3e:5f:d8:c0:6a,,True,Hewlett Packard,False
+cc:3e:5f:d8:9e:e2,,True,Hewlett Packard,False
+d0:7e:28:98:24:eb,,True,Hewlett Packard,False
+d0:7e:28:98:47:c1,,True,Hewlett Packard,False
+d0:7e:28:8d:9c:a3,,True,Hewlett Packard,False
+d0:7e:28:98:1d:67,,True,Hewlett Packard,False
+cc:3e:5f:87:74:29,,True,Hewlett Packard,False
+cc:3e:5f:8d:c0:d7,,True,Hewlett Packard,False
+cc:3e:5f:87:b7:7e,,True,Hewlett Packard,False
+cc:3e:5f:5f:89:21,,True,Hewlett Packard,False
+cc:3e:5f:61:c9:3d,,True,Hewlett Packard,False
+cc:3e:5f:5f:1e:7b,,True,Hewlett Packard,False
+cc:3e:5f:87:75:77,,True,Hewlett Packard,False
+d0:7e:28:97:ed:77,,True,Hewlett Packard,False
+d0:7e:28:8d:86:e8,,True,Hewlett Packard,False
+d0:7e:28:8e:3e:f4,,True,Hewlett Packard,False
+d0:7e:28:98:58:02,,True,Hewlett Packard,False
+d0:7e:28:aa:e3:4f,,True,Hewlett Packard,False
+d0:7e:28:aa:da:ee,,True,Hewlett Packard,False
+do:7e:28:aa:e0:e9,,False,unknown,False
+d0:7e:28:aa:d9:b3,,True,Hewlett Packard,False
+d0:7e:28:aa:e2:6e,,True,Hewlett Packard,False
+d0:7e:28:98:28:ad,,True,Hewlett Packard,False
+d0:7e:28:98:38:b9,,True,Hewlett Packard,False
+00:1e:c1:e1:eb:5a,,True,3COM EUROPE LTD,False
+cc:3e:5f:26:6f:20,,True,Hewlett Packard,False
+d0:7e:28:ae:2a:bd,,True,Hewlett Packard,False
+44:31:92:10:4d:bc,,True,Hewlett Packard,False
+44:31:92:11:f5:24,,True,Hewlett Packard,False
+44:31:92:41:26:0c,,True,Hewlett Packard,False
+44:31:92:41:27:68,,True,Hewlett Packard,False
+cc:3e:5f:b1:32:ba,,True,Hewlett Packard,False
+cc:3e:5f:50:39:82,,True,Hewlett Packard,False
+cc:3e:5f:24:c2:9a,,True,Hewlett Packard,False
+cc:3e:5f:b1:37:c4,,True,Hewlett Packard,False
+cc:3e:5f:50:13:4e,,True,Hewlett Packard,False
+cc:3e:5f:b1:30:53,,True,Hewlett Packard,False
+cc:3e:5f:b1:38:78,,True,Hewlett Packard,False
+d0:7e:28:ad:9b:e6,,True,Hewlett Packard,False
+cc:3e:5f:b1:2b:0d,,True,Hewlett Packard,False
+cc:3e:5f:b1:37:f1,,True,Hewlett Packard,False
+d0:7e:28:ae:20:13,,True,Hewlett Packard,False
+cc:3e:5f:4a:98:57,,True,Hewlett Packard,False
+cc:3e:5f:24:8b:c3,,True,Hewlett Packard,False
+cc:3e:5f:4a:5f:43,,True,Hewlett Packard,False
+cc:3e:5f:4a:2e:01,,True,Hewlett Packard,False
+cc:3e:5f:23:d6:e1,,True,Hewlett Packard,False
+d0:7e:28:98:0d:0e,,True,Hewlett Packard,False
+cc:3e:5f:b6:fd:e1,,True,Hewlett Packard,False
+d0:7e:28:98:55:5d,,True,Hewlett Packard,False
+d0:7e:28:8d:91:ac,,True,Hewlett Packard,False
+d0:7e:28:98:ed:ab,,True,Hewlett Packard,False
+44:31:92:15:a7:eb,,True,Hewlett Packard,False
+20:fd:f1:f1:09:d8,,True,3COM EUROPE LTD,False
+d0:7e:28:98:3d:17,,True,Hewlett Packard,False
+d0:7e:28:98:56:c9,,True,Hewlett Packard,False
+d0:7e:28:98:29:b2,,True,Hewlett Packard,False
+78:48:59:0a:43:9e,,True,Hewlett Packard,False
+d0:7e:28:98:3b:f9,,True,Hewlett Packard,False
+d0:7e:28:98:28:e1,,True,Hewlett Packard,False
+44:31:92:15:ab:e6,,True,Hewlett Packard,False
+78:48:59:0a:43:26,,True,Hewlett Packard,False
+78:48:59:0a:43:bc,,True,Hewlett Packard,False
+78:48:59:0a:42:63,,True,Hewlett Packard,False
+78:48:59:0a:42:18,,True,Hewlett Packard,False
+44:31:92:41:01:58,,True,Hewlett Packard,False
+d0:7e:28:97:db:ff,,True,Hewlett Packard,False
+cc:3e:5f:b7:00:d2,,True,Hewlett Packard,False
+d0:7e:28:97:f9:f3,,True,Hewlett Packard,False
+d0:7e:28:98:36:7d,,True,Hewlett Packard,False
+d0:7e:28:97:f5:2f,,True,Hewlett Packard,False
+cc:3e:5f:cb:9f:16,,True,Hewlett Packard,False
+78:48:59:0c:95:96,,True,Hewlett Packard,False
+78:48:59:23:07:7f,,True,Hewlett Packard,False
+78:48:59:22:dc:b9,,True,Hewlett Packard,False
+78:48:59:22:ef:6a,,True,Hewlett Packard,False
+78:48:59:23:08:24,,True,Hewlett Packard,False
+78:48:59:23:08:7e,,True,Hewlett Packard,False
+44:31:92:10:13:d4,,True,Hewlett Packard,False
+44:31:92:12:37:d0,,True,Hewlett Packard,False
+78:48:59e:b4,,False,unknown,False
+78:48:59:8a:31:61,,True,Hewlett Packard,False
+78:48:59:2b:72:92,,True,Hewlett Packard,False
+78:48:59:2b:34:b8,,True,Hewlett Packard,False
+78:48:59:af:59:d6,,True,Hewlett Packard,False
+44:31:92:11:f5:ac,,True,Hewlett Packard,False
+45:31:92:11:f5:52,,True,unknown,False
+78:48:59:2b:34:1c,,True,Hewlett Packard,False
+78:48:59:af:52:22,,True,Hewlett Packard,False
+78:48:59:a1:34:66,,True,Hewlett Packard,False
+78:48:59:a1:3d:90,,True,Hewlett Packard,False
+78:48:59:2b:38:46,,True,Hewlett Packard,False
+78:48:59:2b:33:9a,,True,Hewlett Packard,False
+78:48:59:2а:d8:18,,False,unknown,False
+78:48:59:8a:19:a6,,True,Hewlett Packard,False
+78:48:59:8a:13:43,,True,Hewlett Packard,False
+78:48:59:8a:16:b8,,True,Hewlett Packard,False
+78:48:59:0c:a6:52,,True,Hewlett Packard,False
+44:31:92:1a::bd:98,,True,Hewlett Packard,False
+78:48:59:a6:f7:b4,,True,Hewlett Packard,False
+78:48:59:8a:17:03,,True,Hewlett Packard,False
+78:48:59:8a:31:52,,True,Hewlett Packard,False
+78:48:59:89:e7:15,,True,Hewlett Packard,False
+78:48:59:2b:32:48,,True,Hewlett Packard,False
+78:48:59:2b:375c,,True,Hewlett Packard,False
+44:31:92:12:37:6a,,True,Hewlett Packard,False
+78:48:59:8a:16;9a,,False,unknown,False
+44:31:92:11:f6:78,,True,Hewlett Packard,False
+78:48:59:af:35:5c,,True,Hewlett Packard,False
+78:48:59:2a:e8:58,,True,Hewlett Packard,False
+44:31:92:50:26:01,,True,Hewlett Packard,False
+5c:8a:38:92:7f:5f,,True,Hewlett Packard,False
+5c:8a:38:92:7e:3f,,True,Hewlett Packard,False
+5c:8a:38:92:7d:9f,,True,Hewlett Packard,False
+44:31:92:50:2a:79,,True,Hewlett Packard,False
+44:31:92:50:0e:49,,True,Hewlett Packard,False
+78:48:59:8a:13:61,,True,Hewlett Packard,False
+78:48:59:89:e5:e9,,True,Hewlett Packard,False
+78:48:59:8a:20:ea,,True,Hewlett Packard,False
+78:48:59:89:da:4f,,True,Hewlett Packard,False
+78:48:59:89:df:e0,,True,Hewlett Packard,False
+44:31:92:50:2e:31,,True,Hewlett Packard,False
+5c:8a:38:92:7e:1f,,True,Hewlett Packard,False
+5c:8a:38:04:48:69,,True,Hewlett Packard,False
+44:31:92:50:2d:a9,,True,Hewlett Packard,False
+5c:8a:38:8c:2b:13,,True,Hewlett Packard,False
+44:31:92:50:2c:01,,True,Hewlett Packard,False
+2c:23:3a:00:56:90,,True,Hewlett Packard,False
+5c:8a:38:9d:1d:72,,True,Hewlett Packard,False
+2c:23:3a:00:61:d4,,True,Hewlett Packard,False
+2c:23:3a:00:51:dc,,True,Hewlett Packard,False
+2c:23:3a:00:61:8e,,True,Hewlett Packard,False
+2c:23:3a:00:61:56,,True,Hewlett Packard,False
+5c:8a:38:9d:1d:52,,True,Hewlett Packard,False
+5c:8a:38:9d:1a:32,,True,Hewlett Packard,False
+e8:f7:24:65:44:8a,,True,Hewlett Packard Enterprise,False
+e8:f7:24:65:46:04,,True,Hewlett Packard Enterprise,False
+44:31:92:50:29:49,,True,Hewlett Packard,False
+44:31:92:50:0e:31,,True,Hewlett Packard,False
+e8:f7:24:65:3b:84,,True,Hewlett Packard Enterprise,False
+e8:f7:24:65:44:ec,,True,Hewlett Packard Enterprise,False
+5c:8a:38:9d:1e:12,,True,Hewlett Packard,False
+5c:8a:38:9d:1e:52,,True,Hewlett Packard,False
+44:31:92:50:2с:79,,False,unknown,False
+44:31:92:50:28:61,,True,Hewlett Packard,False
+44:31:92:50:27:19,,True,Hewlett Packard,False
+44:31:92:50:26:a9,,True,Hewlett Packard,False
+e8:f7:24:65:18:d8,,True,Hewlett Packard Enterprise,False
+2c:23:3a:d4:51:dc,,True,Hewlett Packard,False
+2c:23:3a:d4:a51:a6,,False,unknown,False
+d8:94:03:3c:41:f4,,True,Hewlett Packard Enterprise,False
+d8:94:03:3c:3f:34,,True,Hewlett Packard Enterprise,False
+d8:94:03:3c:17:54,,True,Hewlett Packard Enterprise,False
+e8:f7:24:17:35:60,,True,Hewlett Packard Enterprise,False
+d8:94:03:3c:1d:14,,True,Hewlett Packard Enterprise,False
+d8:94:03:3c:3f:14,,True,Hewlett Packard Enterprise,False
+44:31:92:50:2e:61,,True,Hewlett Packard,False
+44:31:92:50:29:31,,True,Hewlett Packard,False
+2c:23:3a:d4:a7:04,,True,Hewlett Packard,False
+2c:23:3a:d4:a6:08,,True,Hewlett Packard,False
+2c:23:3a:d4:a6:86,,True,Hewlett Packard,False
+e8:f7:24:8a:83:95,,True,Hewlett Packard Enterprise,False
+d8:94:03:43:20:36,,True,Hewlett Packard Enterprise,False
+e8:f7:24:8e:35:ee,,True,Hewlett Packard Enterprise,False
+e8:f7:24:8e:43:62,,True,Hewlett Packard Enterprise,False
+d8:94:03:43:20:44,,True,Hewlett Packard Enterprise,False
+e8:f7:24:cc:cd:8c,,True,Hewlett Packard Enterprise,False
+e8:f7:24:cc:c7:c0,,True,Hewlett Packard Enterprise,False
+e8:f7:24:cc:c9:64,,True,Hewlett Packard Enterprise,False
+e8:f7:24:cc:c9:f0,,True,Hewlett Packard Enterprise,False
+e8:f7:24:cc:e1:12,,True,Hewlett Packard Enterprise,False
+40:b9:3c:29:48:cc,,True,Hewlett Packard Enterprise,False
+40:b9:3c:33:f2:04,,True,Hewlett Packard Enterprise,False
+40:b9:3c:33:ef:72,,True,Hewlett Packard Enterprise,False
+40:b9:3c:34:1b:40,,True,Hewlett Packard Enterprise,False
+40:b9:3c:33:ed:96,,True,Hewlett Packard Enterprise,False
+40:b9:3c:34:0b:64,,True,Hewlett Packard Enterprise,False
+40:b9:3c:33:f2:9e,,True,Hewlett Packard Enterprise,False
+40:b9:3c:34:0b:9c,,True,Hewlett Packard Enterprise,False
+40:b9:3c:34:0c:c2,,True,Hewlett Packard Enterprise,False
+40:b9:3c:33:ef:80,,True,Hewlett Packard Enterprise,False
+40:b9:3c:1a:51:e4,,True,Hewlett Packard Enterprise,False
+40:b9:3c:1a:5c:04,,True,Hewlett Packard Enterprise,False
+40:b9:3c:1a:56:a4,,True,Hewlett Packard Enterprise,False
+40:b9:3c:1a:5c:44,,True,Hewlett Packard Enterprise,False
+40:b9:3c:1a:5d:c4,,True,Hewlett Packard Enterprise,False
+d8:94:03:aa:ff:63,,True,Hewlett Packard Enterprise,False
+d8:94:03:ab:20:db,,True,Hewlett Packard Enterprise,False
+d8:94:03:aa:ff:03,,True,Hewlett Packard Enterprise,False
+d8:94:03:ab:21:0b,,True,Hewlett Packard Enterprise,False
+d8:94:03:ab:01:d3,,True,Hewlett Packard Enterprise,False
+40:b9:3c:8f:98:1f,,True,Hewlett Packard Enterprise,False
+40:b9:3c:8f:7c:3f,,True,Hewlett Packard Enterprise,False
+40:b9:3c:8f:84:df,,True,Hewlett Packard Enterprise,False
+40:b9:3c:53:80:09,,True,Hewlett Packard Enterprise,False
+40:b9:3c:53:7e:69,,True,Hewlett Packard Enterprise,False
+40:b9:3c:53:7b:09,,True,Hewlett Packard Enterprise,False
+40:b9:3c:53:7f:49,,True,Hewlett Packard Enterprise,False
+40:b9:3c:53:7f:49,,True,Hewlett Packard Enterprise,False
+10:4f:58:b8:e0:00,,True,Hewlett Packard Enterprise,False
+10:4f:58:b8:c0:d0,,True,Hewlett Packard Enterprise,False
+8c:85:c1:1a:78:d0,,True,Hewlett Packard Enterprise,False
+d0:7e:28:1d:c9:72,,True,Hewlett Packard,False
+d0:7e:28:98:6b:86,,True,Hewlett Packard,False
+d0:7e:28:8b:6f:94,,True,Hewlett Packard,False
+d0:7e:28:1a:4e:e6,,True,Hewlett Packard,False
+d0:7e:28:4b:d7:aa,,True,Hewlett Packard,False
+6c:3b:6b:05:43:70,,True,Routerboard.com,False
+cc:2d:e0:e9:02:e8,,True,Routerboard.com,False
+d4:ca:6d:89:2d:8c,,True,Routerboard.com,False
+78:48:59:2b:30:26,,True,Hewlett Packard,False
+14-eb-b6-cf-73-17,,True,TP-Link Systems Inc,False
+34-60-f9-da-c3-2c,,True,TP-Link Systems Inc,False
+34-60-f9-da-c4-b4,,True,TP-Link Systems Inc,False
+30-de-4b-78-6a-cf,,True,TP-Link Systems Inc,False
+30-de-4b-78-6a-66,,True,TP-Link Systems Inc,False
+30-de-4b-78-69-4c,,True,TP-Link Systems Inc,False
+98-03_8e_7a_48_8a,,False,unknown,False
+00:0e:5e:0e:dd:fb,,True,"Raisecom Technology CO., LTD",False
+18:0f:76:50:42:28,,True,D-Link International,False
+18:0f:76:50:4a:06,,True,D-Link International,False
+18:0f:76:50:42:74,,True,D-Link International,False
+18:0f:76:50:42:3b,,True,D-Link International,False
+18:0f:76:50:49:a7,,True,D-Link International,False
+78:32:1b:19:17:04,,True,D-Link International,False
+40-9b-cd-81-d6-e4,,True,D-Link International,False
+a0:ab:1b:3b:d7:c4,,True,D-Link International,False
+80:26:89:3f:7d:3a,,True,D-Link International,False
+80:26:89:3f:7d:2a,,True,D-Link International,False
+10:62:eb:02:0d:4b,,True,D-Link International,False
+c8:be:19:e8:71:51,,True,D-Link International,False
+c4:12:f5:1e:2f:1c,,True,D-Link International,False
+c4:12:f5:1e:2f:4c,,True,D-Link International,False
+c4:12:f5:1e:2f:0c,,True,D-Link International,False
+c4:12:f5:1e:2e:fc,,True,D-Link International,False
+c4:12:f5:1e:2f:3c,,True,D-Link International,False
+90-94-e4-d4-a9-e4,,True,D-Link International,False
+90:94:e4:d4:a9:a4,,True,D-Link International,False
+80:26:89:3f:7d:0a,,True,D-Link International,False
+80:26:89:3f:7d:4a,,True,D-Link International,False
+40:9b:cd:81:d6:b4,,True,D-Link International,False
+40:9b:cd:81:bc:44,,True,D-Link International,False
+40:9b:cd:81:bc:04,,True,D-Link International,False
+78:32:1b:19:1c:a8,,True,D-Link International,False
+40:9b:cd:81:bc:24,,True,D-Link International,False
+40:9b:cd:81:bb:f4,,True,D-Link International,False
+40:9b:cd:81:d6:c4,,True,D-Link International,False
+40:9b:cd:81:bc:34,,True,D-Link International,False
+40:9b:cd:81:bc:14,,True,D-Link International,False
+40:9b:cd:81:d6:d4,,True,D-Link International,False
+18:0f:76:f1:a2:be,,True,D-Link International,False
+18:0f:76:f1:a2:ce,,True,D-Link International,False
+18:0f:76:f1:a2:ae,,True,D-Link International,False
+18:0f:76:f1:a5:ce,,True,D-Link International,False
+18:0f:76:f1:a5:de,,True,D-Link International,False
+18:0f:76:f1:a5:8e,,True,D-Link International,False
+18:0f:76:f1:a5:ae,,True,D-Link International,False
+18:0f:76:f1:a5:be,,True,D-Link International,False
+18:0f:76:f1:a2:de,,True,D-Link International,False
+18:0f:76:f1:a5:9e,,True,D-Link International,False
+58:d5:6e:31:89:19,,True,D-Link International,False
+58:d5:6e:31:89:09,,True,D-Link International,False
+18:0f:76:f1:a3:2e,,True,D-Link International,False
+18:0f:76:f1:a7:8e,,True,D-Link International,False
+18:0f:76:f1:a7:7e,,True,D-Link International,False
+58:d5:6e:32:c8:8d,,True,D-Link International,False
+58:d5:6e:32:c6:8c,,True,D-Link International,False
+58:d5:6e:32:c9:25,,True,D-Link International,False
+00:ad:24:14:33:7a,,True,D-Link International,False
+00:ad:24:14:33:41,,True,D-Link International,False
+00:ad:24:9d:04:7c,,True,D-Link International,False
+00:ad:24:9d:0b:04,,True,D-Link International,False
+00:ad:24:9d:04:a2,,True,D-Link International,False
+00:ad:24:9d:0a:f1,,True,D-Link International,False
+00:ad:24:9c:d3:a6,,True,D-Link International,False
+18:0f:76:f4:3f:68,,True,D-Link International,False
+18:0f:76:f4:3f:58,,True,D-Link International,False
+18:0f:76:f4:3f:48,,True,D-Link International,False
+18:0f:76:f4:3f:78,,True,D-Link International,False
+18:0f:76:f4:3f:88,,True,D-Link International,False
+00:ad:24:0d:88:a6,,True,D-Link International,False
+58:d5:6e:fa:10:5c,,True,D-Link International,False
+58:d5:6e:fa:10:6c,,True,D-Link International,False
+00:ad:24:0d:88:96,,True,D-Link International,False
+00:ad:24:0d:88:86,,True,D-Link International,False
+00:ad:24:3a:ab:f5,,True,D-Link International,False
+00:ad:24:3a:85:a5,,True,D-Link International,False
+00:ad:24:3a:ab:c5,,True,D-Link International,False
+00:ad:24:3a:ac:05,,True,D-Link International,False
+00:ad:24:3a:ab:d5,,True,D-Link International,False
+00:ad:24:3a:ab:b5,,True,D-Link International,False
+c4:e9:0a:b3:98:a3,,True,D-Link International,False
+fo:b4:d2:3b:a2:f3,,False,unknown,False
+fo:b4:d2:3b:a3:52,,False,unknown,False
+c4:e9:0a:b3:98:90,,True,D-Link International,False
+f4:8c:eb:e8:97:1b,,True,D-Link International,False
+00:ad:24:3a:85:95,,True,D-Link International,False
+00:ad:24:3a:85:75,,True,D-Link International,False
+f4:8c:eb:e8:9b:6b,,True,D-Link International,False
+f4:8c:eb:e8:9a:5b,,True,D-Link International,False
+f4:8c:eb:e8:9a:6b,,True,D-Link International,False
+f0:b4:d2:f5:c4:8e,,True,D-Link International,False
+c4e90ab38cb0,,True,D-Link International,False
+c4e90ab38cc3,,True,D-Link International,False
+f0b4d2f5c80b,,True,D-Link International,False
+f0b4d2f5c7f8,,True,D-Link International,False
+f0b4d2f5c81e,,True,D-Link International,False
+a0a3f033f92e,,True,D-Link International,False
+a0a3f02f8f3d,,True,D-Link International,False
+e01cfc6d9100,,True,D-Link International,False
+e01cfc6d90e0,,True,D-Link International,False
+e01cfc6d90c0,,True,D-Link International,False
+e01cfc6d90b0,,True,D-Link International,False
+e01cfc6d90d0,,True,D-Link International,False
+bc2228dc55d2,,True,D-Link International,False
+bc2228dc55bf,,True,D-Link International,False
+bc2228dc457e,,True,D-Link International,False
+04bad6af30dd,,True,D-Link Corporation,False
+6429431cd0b8,,True,D-Link Corporation,False
+64294321aace,,True,D-Link Corporation,False
+04bad6af2eb6,,True,D-Link Corporation,False
+6429431ce03b,,True,D-Link Corporation,False
+6429431cd5ea,,True,D-Link Corporation,False
+6429431cdf0b,,True,D-Link Corporation,False
+04-ba-d6-1c-24-bb,,True,D-Link Corporation,False
+04-ba-d6-1c-24-b9,,True,D-Link Corporation,False
+64-29-43-22-0e-42,,True,D-Link Corporation,False
+64-29-43-22-0e-09,,True,D-Link Corporation,False
+64-29-43-22-0d-e3,,True,D-Link Corporation,False
+64-29-43-22-0d-d0,,True,D-Link Corporation,False
+64-29-43-22-0e-1c,,True,D-Link Corporation,False
+64-29-43-1c-e1-dd,,True,D-Link Corporation,False
+64-29-43-1c-e1-7e,,True,D-Link Corporation,False
+c8:78:7d:85:35:b1,,True,D-Link Corporation,False
+c8:78:7d:85:38:5d,,True,D-Link Corporation,False
+c8:78:7d:85:35:c4,,True,D-Link Corporation,False
+64-29-43-21-cd-fc,,True,D-Link Corporation,False
+64-29-43-21-ce-6e,,True,D-Link Corporation,False
+64-29-43-21-d4-aa,,True,D-Link Corporation,False
+64-29-43-21-ce-f3,,True,D-Link Corporation,False
+64-29-43-21-d5-1с,,False,unknown,False
+04-ba-d6-30-8d-c0,,True,D-Link Corporation,False
+04-ba-d6-30-8f-20,,True,D-Link Corporation,False
+04-ba-d6-30-87-90,,True,D-Link Corporation,False
+04-ba-d6-30-cd-d0,,True,D-Link Corporation,False
+04-ba-d6-30-c9-90,,True,D-Link Corporation,False
+04-ba-d6-30-d5-10,,True,D-Link Corporation,False
+04-ba-d6-30-c9-f0,,True,D-Link Corporation,False
+04-ba-d6-30-c9-c0,,True,D-Link Corporation,False
+a4-2a-95-91-e4-70,,True,D-Link International,False
+a4-2a-95-91-e4-30,,True,D-Link International,False
+a4-2a-95-91-dc-d0,,True,D-Link International,False
+dc-ea-e7-0d-1c-b2,,True,D-Link Corporation,False
+dc-ea-e7-0d-1c-9f,,True,D-Link Corporation,False
+dc-ea-e7-0d-1c-c5,,True,D-Link Corporation,False
+dc-ea-e7-0d-1c-d8,,True,D-Link Corporation,False
+dc-ea-e7-0d-1c-eb,,True,D-Link Corporation,False
+dc-ea-e7-58-ee-27,,True,D-Link Corporation,False
+dc-ea-e7-58-f2-3c,,True,D-Link Corporation,False
+dc-ea-e7-58-f2-29,,True,D-Link Corporation,False
+dc-ea-e7-f6-e3-1e,,True,D-Link Corporation,False
+dc-ea-e7-f6-e3-6a,,True,D-Link Corporation,False
+dc-ea-e7-f6-e3-7d,,True,D-Link Corporation,False
+dc-ea-e7-f6-e3-57,,True,D-Link Corporation,False
+dc-ea-e7-f6-ba-72,,True,D-Link Corporation,False
+dc-ea-e7-f6-ba-5f,,True,D-Link Corporation,False
+dc-ea-e7-f6-e3-31,,True,D-Link Corporation,False
+dc-ea-e7-f6-ba-39,,True,D-Link Corporation,False
+dc-ea-e7-f6-e3-44,,True,D-Link Corporation,False
+dc-ea-e7-f6-ba-13,,True,D-Link Corporation,False
+dc-ea-e7-0d-40-78,,True,D-Link Corporation,False
+dc-ea-e7-0d-40-52,,True,D-Link Corporation,False
+dc-ea-e7-f6-b4-a8,,True,D-Link Corporation,False
+dc-ea-e7-7c-7a-02,,True,D-Link Corporation,False
+04-ba-d6-30-d6-80,,True,D-Link Corporation,False
+04-ba-d6-48-2c-c0,,True,D-Link Corporation,False
+04-2a-95-91-e4-a0,,True,unknown,False
+04-ba-d6-30-95-80,,True,D-Link Corporation,False
+a4-2a-95-91-dd-d0,,True,D-Link International,False
+04-ba-d6-30-d6-a0,,True,D-Link Corporation,False
+04-ba-d6-48-2c-b0,,True,D-Link Corporation,False
+04-2a-95-91-e5-10,,True,unknown,False
+00:20:d6:b4:0f:f1,,True,"Breezecom, Ltd.",False
+00:20:d6:b4:31:c7,,True,"Breezecom, Ltd.",False
+00:20:d6:b4:52:c8,,True,"Breezecom, Ltd.",False
+00-20-d6-b4-17-f7,,True,"Breezecom, Ltd.",False
+00-20-d6-bc-0a-0a,,True,"Breezecom, Ltd.",False
+00-20-d6-bc-24-75,,True,"Breezecom, Ltd.",False
+00:26:5a:ab:44:ca,,True,D-Link Corporation,False
+00:26:5a:ab:44:ba,,True,D-Link Corporation,False
+00:26:5a:ab:3a:ae,,True,D-Link Corporation,False
+00:26:5a:ab:44:b8,,True,D-Link Corporation,False
+00:26:5a:ab:3a:88,,True,D-Link Corporation,False
+00:26:5a:ab:44:ea,,True,D-Link Corporation,False
+00:26:5a:ab:44:ec,,True,D-Link Corporation,False
+00:26:5a:ab:44:e8,,True,D-Link Corporation,False
+00:26:5a:ab:44:b2,,True,D-Link Corporation,False
+00:26:5a:ab:44:a6,,True,D-Link Corporation,False
+00:26:5a:ab:a9:32,,True,D-Link Corporation,False
+00:26:5a:ab:a9:2с,,False,unknown,False
+00:26:5a:ab:a9:20,,True,D-Link Corporation,False
+00:26:5a:ab:3e:72,,True,D-Link Corporation,False
+00:26:5a:ab:a9:42,,True,D-Link Corporation,False
+00:26:5a:ab:a8:ee,,True,D-Link Corporation,False
+00:26:5a:ab:a9:30,,True,D-Link Corporation,False
+00:26:5a:ab:a9:50,,True,D-Link Corporation,False
+00:26:5a:ab:a9:3a,,True,D-Link Corporation,False
+00:26:5a:ab:a9:34,,True,D-Link Corporation,False
+00:26:5a:ab:a9:3e,,True,D-Link Corporation,False
+00:26:5a:ab:a9:64,,True,D-Link Corporation,False
+00:26:5a:ab:a8:90,,True,D-Link Corporation,False
+00:26:5a:ab:a5:94,,True,D-Link Corporation,False
+00:26:5a:ab:a5:8a,,True,D-Link Corporation,False
+00:26:5a:ab:a9:4a,,True,D-Link Corporation,False
+00:26:5a:ab:46:92,,True,D-Link Corporation,False
+00:26:5a:ab:9c:e2,,True,D-Link Corporation,False
+00:26:5a:ab:9c:ea,,True,D-Link Corporation,False
+00:26:5a:ab:a9:2e,,True,D-Link Corporation,False
+00:26:5a:ab:a9:2a,,True,D-Link Corporation,False
+00:26:5a:ab:a9:60,,True,D-Link Corporation,False
+00:26:5a:ab:46:8a,,True,D-Link Corporation,False
+00:26:5a:ab:46:9e,,True,D-Link Corporation,False
+00:26:5a:ab:45:c2,,True,D-Link Corporation,False
+00:26:5a:ab:45:a8,,True,D-Link Corporation,False
+00:26:5a:ab:45:с0,,False,unknown,False
+00:26:5a:ab:a9:4с,,False,unknown,False
+00:26:5a:ab:a9:52,,True,D-Link Corporation,False
+00:26:5a:ab:a9:54,,True,D-Link Corporation,False
+00:26:5a:ab:a9:48,,True,D-Link Corporation,False
+00:26:5a:ab:a0:94,,True,D-Link Corporation,False
+00:26:5a:ab:3e:5c,,True,D-Link Corporation,False
+00:26:5a:ab:a9:56,,True,D-Link Corporation,False
+00:26:5a:ab:3e:56,,True,D-Link Corporation,False
+00:26:5a:ab:3d:c2,,True,D-Link Corporation,False
+00:26:5a:ab:3d:d8,,True,D-Link Corporation,False
+00:26:5a:ab:3e:4a,,True,D-Link Corporation,False
+00:26:5a:ab:3e:5a,,True,D-Link Corporation,False
+00:26:5a:ab:3e:5e,,True,D-Link Corporation,False
+00:26:5a:ab:3e:62,,True,D-Link Corporation,False
+00:26:5a:ab:3e:48,,True,D-Link Corporation,False
+00:26:5a:ab:42:10,,True,D-Link Corporation,False
+1c:af:f7:24:dd:16,,True,D-Link International,False
+1c:af:f7:24:de:d8,,True,D-Link International,False
+1c:af:f7:24:d8:06,,True,D-Link International,False
+1c:af:f7:24:da:da,,True,D-Link International,False
+1c:af:f7:24:d9:8c,,True,D-Link International,False
+1c:af:f7:24:de:34,,True,D-Link International,False
+1c:af:f7:24:de:1a,,True,D-Link International,False
+1c:af:f7:24:db:20,,True,D-Link International,False
+1c:af:f7:24:dd:50,,True,D-Link International,False
+1c:af:f7:24:de:6e,,True,D-Link International,False
+1c:af:f7:24:de:3c,,True,D-Link International,False
+b8:a3:86:a4:ed:12,,True,D-Link International,False
+1c:af:f7:24:de:2e,,True,D-Link International,False
+00:26:5a:ab:42:10,,True,D-Link Corporation,False
+00:26:5a:ab:42:12,,True,D-Link Corporation,False
+1c:af:f7:24:de:2a,,True,D-Link International,False
+1c:af:f7:24:d9:62,,True,D-Link International,False
+1c:af:f7:24:de:22,,True,D-Link International,False
+1c:af:f7:24:de:28,,True,D-Link International,False
+00:26:5a:ab:42:0e,,True,D-Link Corporation,False
+1c:af:f7:24:de:36,,True,D-Link International,False
+1c:af:f7:24:de:30,,True,D-Link International,False
+1c:af:f7:24:d8:50,,True,D-Link International,False
+00:26:5a:ab:41:da,,True,D-Link Corporation,False
+00:26:5a:ab:42:0a,,True,D-Link Corporation,False
+1c:bd:b9:30:06:2e,,True,D-Link International,False
+1c:bd:b9:30:08:34,,True,D-Link International,False
+1c:bd:b9:30:05:fc,,True,D-Link International,False
+1c:bd:b9:30:06:30,,True,D-Link International,False
+1c:bd:b9:30:05:f8,,True,D-Link International,False
+1c:bd:b9:30:06:d2,,True,D-Link International,False
+1c:bd:b9:30:05:fe,,True,D-Link International,False
+1c:bd:b9:30:06:ba,,True,D-Link International,False
+1c:bd:b9:30:06:26,,True,D-Link International,False
+1c:bd:b9:30:06:b6,,True,D-Link International,False
+1c:bd:b9:30:05:f0,,True,D-Link International,False
+1c:bd:b9:30:06:14,,True,D-Link International,False
+1с:bd:b9:30:06:d8,,False,unknown,False
+b8:a3:86:bc:59:ee,,True,D-Link International,False
+b8:a3:86:bc:59:a2,,True,D-Link International,False
+b8:a3:86:bc:58:e4,,True,D-Link International,False
+b8:a3:86:bc:57:78,,True,D-Link International,False
+b8:a3:86:bc:59:ec,,True,D-Link International,False
+b8:a3:86:bc:58:e6,,True,D-Link International,False
+b8:a3:86:bc:57:4e,,True,D-Link International,False
+b8:a3:86:bc:58:e8,,True,D-Link International,False
+b8:a3:86:bc:57:56,,True,D-Link International,False
+b8:a3:86:bc:56:96,,True,D-Link International,False
+b8:a3:86:bc:58:de,,True,D-Link International,False
+b8:a3:86:bc:58:e0,,True,D-Link International,False
+b8:a3:86:bc:57:52,,True,D-Link International,False
+b8:a3:86:bc:57:6c,,True,D-Link International,False
+b8:a3:86:bc:57:46,,True,D-Link International,False
+b8:a3:86:bc:57:5e,,True,D-Link International,False
+b8:a3:86:bc:59:e2,,True,D-Link International,False
+b8:a3:86:bc:53:84,,True,D-Link International,False
+b8:a3:86:bc:57:5a,,True,D-Link International,False
+1c:bd:b9:30:09:80,,True,D-Link International,False
+00:26:5a:ab:42:14,,True,D-Link Corporation,False
+00:26:5a:ab:42:1c,,True,D-Link Corporation,False
+00:26:5a:ab:42:24,,True,D-Link Corporation,False
+1c:bd:b9:30:07:ea,,True,D-Link International,False
+1c:bd:b9:30:06:e2,,True,D-Link International,False
+b8:a3:86:bc:57:5c,,True,D-Link International,False
+1c:bd:b9:30:06:62,,True,D-Link International,False
+1c:bd:b9:30:08:4e,,True,D-Link International,False
+1c:bd:b9:30:08:48,,True,D-Link International,False
+1c:bd:b9:30:06:96,,True,D-Link International,False
+b8:a3:86:a4:ed:2e,,True,D-Link International,False
+горшков не записал,,False,unknown,False
+b8:a3:86:a4:ec:82,,True,D-Link International,False
+b8:a3:86:a4:ec:7c,,True,D-Link International,False
+b8:a3:86:a4:ec:8c,,True,D-Link International,False
+b8:a3:86:a4:ed:26,,True,D-Link International,False
+b8:a3:86:a4:ec:90,,True,D-Link International,False
+b8:a3:86:9a:0b:ce,,True,D-Link International,False
+b8:a3:86:a4:ec:cc,,True,D-Link International,False
+b8:a3:86:a4:ec:c8,,True,D-Link International,False
+b8:a3:86:a4:eb:f0,,True,D-Link International,False
+b8:a3:86:a4:ec:dc,,True,D-Link International,False
+b8:a3:86:a4:eb:84,,True,D-Link International,False
+b8:a3:86:a4:eb:68,,True,D-Link International,False
+b8:a3:86:a4:eb:78,,True,D-Link International,False
+b8:a3:86:a4:eb:58,,True,D-Link International,False
+b8:a3:86:a4:eb:6a,,True,D-Link International,False
+b8:a3:86:a4:eb:10,,True,D-Link International,False
+b8:a3:86:a4:ed:1с,,False,unknown,False
+b8:a3:86:a4:ed:1a,,True,D-Link International,False
+b8:a3:86:a4:ed:08,,True,D-Link International,False
+b8:a3:86:a4:eb:8a,,True,D-Link International,False
+b8:a3:86:a4:eb:44,,True,D-Link International,False
+b8:a3:86:a4:eb:7a,,True,D-Link International,False
+ac:f1:df:2a:6e:f0,,True,D-Link International,False
+ac:f1:df:2a:70:74,,True,D-Link International,False
+ac:f1:df:2a:6e:f2,,True,D-Link International,False
+b8:a3:86:a4:ec:f4,,True,D-Link International,False
+b8:a3:86:a4:eb:66,,True,D-Link International,False
+b8:a3:86:a4:eb:6c,,True,D-Link International,False
+b8:a3:86:a4:eb:72,,True,D-Link International,False
+ac:f1:df:87:11:с8,,False,unknown,False
+b8:a3:86:a4:ec:84,,True,D-Link International,False
+ac:f1:df:87:16:ba,,True,D-Link International,False
+ac:f1:df:87:10:58,,True,D-Link International,False
+ac:f1:df:87:10:5c,,True,D-Link International,False
+1с:7e:e5:fe:a8:f8,,False,unknown,False
+ac:f1:df:87:1b:c8,,True,D-Link International,False
+ac:f1:df:87:10:6c,,True,D-Link International,False
+ac:f1:df:87:1b:ca,,True,D-Link International,False
+ac:f1:df:87:11:d6,,True,D-Link International,False
+ac:f1:df:87:10:70,,True,D-Link International,False
+ac:f1:df:87:10:7c,,True,D-Link International,False
+ac:f1:df:87:10:76,,True,D-Link International,False
+ac:f1:df:87:0d:32,,True,D-Link International,False
+ac:f1:df:87:17:f4,,True,D-Link International,False
+ac:f1:df:87:17:e8,,True,D-Link International,False
+ac:f1:df:87:16:76,,True,D-Link International,False
+ac:f1:df:87:1b:c6,,True,D-Link International,False
+ac:f1:df:87:1b:be,,True,D-Link International,False
+ac:f1:df:87:18:b8,,True,D-Link International,False
+ac:f1:df:87:16:0e,,True,D-Link International,False
+ac:f1:df:87:11:cc,,True,D-Link International,False
+ac:f1:df:87:10:6a,,True,D-Link International,False
+ac:f1:df:87:17:f6,,True,D-Link International,False
+ac:f1:df:87:1e:06,,True,D-Link International,False
+ac:f1:df:87:18:72,,True,D-Link International,False
+ac:f1:df:d1:27:b2,,True,D-Link International,False
+ac:f1:df:87:18:76,,True,D-Link International,False
+ac:f1:df:d1:33:3a,,True,D-Link International,False
+ac:f1:df:87:19:26,,True,D-Link International,False
+ac:f1:df:d1:2e:36,,True,D-Link International,False
+ac:f1:df:87:1d:64,,True,D-Link International,False
+ac:f1:df:87:11:d4,,True,D-Link International,False
+ac:f1:df:87:0e:44,,True,D-Link International,False
+ac:f1:df:87:19:e6,,True,D-Link International,False
+ac:f1:df:87:15:4c,,True,D-Link International,False
+ac:f1:df:87:0d:d6,,True,D-Link International,False
+ac:f1:df:87:1e:0a,,True,D-Link International,False
+ac:f1:df:87:1d:fc,,True,D-Link International,False
+ac:f1:df:87:1b:d0,,True,D-Link International,False
+ac:f1:df:87:1c:64,,True,D-Link International,False
+ac:f1:df:87:1e:02,,True,D-Link International,False
+ac:f1:df:87:0b:64,,True,D-Link International,False
+ac:f1:df:87:0d:e8,,True,D-Link International,False
+ac:f1:df:87:1e:1c,,True,D-Link International,False
+ac:f1:df:87:1e:1e,,True,D-Link International,False
+ac:f1:df:87:17:90,,True,D-Link International,False
+ac:f1:df:87:1d:62,,True,D-Link International,False
+ac:f1:df:87:0f:d8,,True,D-Link International,False
+ac:f1:df:87:17:9c,,True,D-Link International,False
+ac:f1:df:87:1e:10,,True,D-Link International,False
+ac:f1:df:87:18:6e,,True,D-Link International,False
+ac:f1:df:87:1e:00,,True,D-Link International,False
+ac:f1:df:87:1e:14,,True,D-Link International,False
+ac:f1:df:87:14:2c,,True,D-Link International,False
+ac:f1:df:87:1e:18,,True,D-Link International,False
+ac:f1:df:d1:30:c0,,True,D-Link International,False
+ac:f1:df:87:1a:b6,,True,D-Link International,False
+ac:f1:df:87:12:46,,True,D-Link International,False
+ac:f1:df:87:16:74,,True,D-Link International,False
+ac:f1:df:87:0e:12,,True,D-Link International,False
+ac:f1:df:87:1e:08,,True,D-Link International,False
+ac:f1:df:87:18:74,,True,D-Link International,False
+ac:f1:df:87:1a:a6,,True,D-Link International,False
+ac:f1:df:87:1a:a8,,True,D-Link International,False
+ac:f1:df:87:1a:a2,,True,D-Link International,False
+ac:f1:df:87:1a:ae,,True,D-Link International,False
+ac:f1:df:87:0d:36,,True,D-Link International,False
+ac:f1:df:87:11:c4,,True,D-Link International,False
+ac:f1:df:87:10:68,,True,D-Link International,False
+ac:f1:df:87:17:e6,,True,D-Link International,False
+ac:f1:df:87:17:f2,,True,D-Link International,False
+ac:f1:df:87:17:e0,,True,D-Link International,False
+ac:f1:df:87:17:e5,,True,D-Link International,False
+ac:f1:df:87:19:fe,,True,D-Link International,False
+ac:f1:df:87:18:10,,True,D-Link International,False
+ac:f1:df:87:19:c4,,True,D-Link International,False
+ac:f1:df:87:10:2e,,True,D-Link International,False
+ac:f1:df:87:1e:1a,,True,D-Link International,False
+ac:f1:df:87:11:d2,,True,D-Link International,False
+ac:f1:df:87:0d:34,,True,D-Link International,False
+ac:f1:df:87:11:ba,,True,D-Link International,False
+ac:f1:df:87:11:ce,,True,D-Link International,False
+ac:f1:df:87:0d:30,,True,D-Link International,False
+ac:f1:df:87:11:b2,,True,D-Link International,False
+ac:f1:df:87:16:98,,True,D-Link International,False
+ac:f1:df:87:1e:0e,,True,D-Link International,False
+ac:f1:df:87:1e:0e,,True,D-Link International,False
+ac:f1:df:87:15:f8,,True,D-Link International,False
+ac:f1:df:87:11:d8,,True,D-Link International,False
+1c:bd:b9:30:06:30,,True,D-Link International,False
+c8:d3:a3:4d;57:32,,False,unknown,False
+c8:d3:a3:4d:57:3a,,True,D-Link International,False
+c8:d3:a3:4d:57:40,,True,D-Link International,False
+c8:d3:a3:4d:57:3e,,True,D-Link International,False
+c8:d3:a3:4d:57:36,,True,D-Link International,False
+00:26:5a:ab:45:40,,True,D-Link Corporation,False
+00:26:5a:ab:45:2a,,True,D-Link Corporation,False
+00:26:5a:ab:45:20,,True,D-Link Corporation,False
+00:26:5a:ab:45:3e,,True,D-Link Corporation,False
+00:26:5a:ab:45:2c,,True,D-Link Corporation,False
+00:26:5a:ab:a8:88,,True,D-Link Corporation,False
+00:26:5a:ab:a1:30,,True,D-Link Corporation,False
+00:26:5a:ab:3a:f8,,True,D-Link Corporation,False
+b8:a3:86:a4:ec:7e,,True,D-Link International,False
+c8:d3:a3:4d:57:4e,,True,D-Link International,False
+00:a0:c5:fa:a1:a3,,True,Zyxel Communications Corporation,False
+00:a0:c5:60:f3:bb,,True,Zyxel Communications Corporation,False
+0:a0:c5:50:94:31,,False,unknown,False
+00:a0:c5:ff:e6:8b,,True,Zyxel Communications Corporation,False
+00:a0:c5:60:f3:bc,,True,Zyxel Communications Corporation,False
+00:a0:c5:ff:e6:8a,,True,Zyxel Communications Corporation,False
+00:13:49:da:fb:20,,True,Zyxel Communications Corporation,False
+00:19:cb:08:57:a1,,True,Zyxel Communications Corporation,False
+00:a0:c5:31:48:f8,,True,Zyxel Communications Corporation,False
+00:13:49:da:fb:69,,True,Zyxel Communications Corporation,False
+00:13:49:da:fb:68,,True,Zyxel Communications Corporation,False
+00:19:cb:3c:86:ab,,True,Zyxel Communications Corporation,False
+00:13:49:da:fb:1f,,True,Zyxel Communications Corporation,False
+00:a0:c5:31:4a:a6,,True,Zyxel Communications Corporation,False
+00:13:49:e0:59:22,,True,Zyxel Communications Corporation,False
+00:a0:c5:81:2d:c3,,True,Zyxel Communications Corporation,False
+00:a0:c5:46:a6:ff,,True,Zyxel Communications Corporation,False
+00:a0:c5:55:98:20,,True,Zyxel Communications Corporation,False
+00:a0:c5:5c:de:71,,True,Zyxel Communications Corporation,False
+00:a0:c5:70:fd:67,,True,Zyxel Communications Corporation,False
+00:a0:c5:31:4b:0a,,True,Zyxel Communications Corporation,False
+00:13:49:e0:59:23,,True,Zyxel Communications Corporation,False
+00:19:cb:4e:9d:ac,,True,Zyxel Communications Corporation,False
+00:19:cb:10:34:be,,True,Zyxel Communications Corporation,False
+00:19:cb:10:37:32,,True,Zyxel Communications Corporation,False
+00:19:cb:1f:5a:41,,True,Zyxel Communications Corporation,False
+00:30:4f:5b:b3:8f,,True,PLANET Technology Corporation,False
+01:30:4f:2a:bb:66,,True,unknown,False
+00:19:cb:43:93:b8,,True,Zyxel Communications Corporation,False
+00:13:49:d2:07:c1,,True,Zyxel Communications Corporation,False
+00:a0:c5:31:45:f6,,True,Zyxel Communications Corporation,False
+00:19:cb:43:93:b7,,True,Zyxel Communications Corporation,False
+00:19:cb:3c:86:9c,,True,Zyxel Communications Corporation,False
+b0:b2:dc:35:be:a1,,True,Zyxel Communications Corporation,False
+64:d1:54:c0:1f:14,,True,Routerboard.com,False
+64:d1:54:c0:1e:de,,True,Routerboard.com,False
+b8:69:f4:44:3c:67,,True,Routerboard.com,False
+b8:69:f4:44:3e:05,,True,Routerboard.com,False
+64:d1:54::e8:81:e4,,True,Routerboard.com,False
+64:d1:54::e8:7c:98,,True,Routerboard.com,False
+64:d1:54::e8:7e:12,,True,Routerboard.com,False
+64:d1:54::e8:6a:0e,,True,Routerboard.com,False
+64:d1:54::e8:81:ea,,True,Routerboard.com,False
+64:d1:54::e8:87:9c,,True,Routerboard.com,False
+64:d1:54:c4:83:ee,,True,Routerboard.com,False
+6c:3b:6b:e8:d3:bc,,True,Routerboard.com,False
+5c:f4:ab:c6:a2:5c,,True,Zyxel Communications Corporation,False
+5c:f4:ab:c6:a2:72,,True,Zyxel Communications Corporation,False
+5c:f4:ab:c6:a2:67,,True,Zyxel Communications Corporation,False
+5c:f4:ab:c6:a2:7d,,True,Zyxel Communications Corporation,False
+5c:f4:ab:c6:ac:28,,True,Zyxel Communications Corporation,False
+4c:5e:0c:be:eb:f4,,True,Routerboard.com,False
+e4:8d:8c:fd:26:d0,,True,Routerboard.com,False
+4c:5e:0c:be:ed:07,,True,Routerboard.com,False
+5c:f4:ab:c6:ac:07,,True,Zyxel Communications Corporation,False
+5c:f4:ab:c6:9e:5d,,True,Zyxel Communications Corporation,False
+10:7b:ef:e3:0d:ae,,True,Zyxel Communications Corporation,False
+d4:ca:6d:1b:f0:6d,,True,Routerboard.com,False
+00:0c:42:6e:9d:57,,True,Routerboard.com,False
+00:0c:42:6e:9d:69,,True,Routerboard.com,False
+00:0c:42:6e:9d:c1,,True,Routerboard.com,False
+00:0c:42:6e:9d:9d,,True,Routerboard.com,False
+00:0c:42:6e:9d:9e,,True,Routerboard.com,False
+4c:5e:0c:be:ed:0e,,True,Routerboard.com,False
+00:0c:42:6e:9d:af,,True,Routerboard.com,False
+00:0c:42:6e:9d:5a,,True,Routerboard.com,False
+00:0c:42:6e:9d:a6,,True,Routerboard.com,False
+00:0c:42:6e:9d:7a,,True,Routerboard.com,False
+00:0c:42:6e:75:7f,,True,Routerboard.com,False
+00:0c:42:ca:27:07,,True,Routerboard.com,False
+00:0c:42:6e:9d:8c,,True,Routerboard.com,False
+00:0c:42:6e:9c:6d,,True,Routerboard.com,False
+00:0c:42:6e:9d:6f,,True,Routerboard.com,False
+00:0c:42:6e:9d:4c,,True,Routerboard.com,False
+00:0c:42:6e:9d:87,,True,Routerboard.com,False
+00:0c:42:6e:9c:6e,,True,Routerboard.com,False
+00:0c:42:6e:9d:a4,,True,Routerboard.com,False
+4c:5e:0c:be:ee:56,,True,Routerboard.com,False
+e4:8d:8c:fb:7b:49,,True,Routerboard.com,False
+4c:5e:0c:be:ed:0a,,True,Routerboard.com,False
+4c:5e:0c:be:ee:57,,True,Routerboard.com,False
+64:d1:54:c4:84:1e,,True,Routerboard.com,False
+5c:f4:ab:c6:a2:51,,True,Zyxel Communications Corporation,False
+64:d1:54:c0:1e: cc,,False,unknown,False
+64:d1:54:c0:1e: d8,,False,unknown,False
+64:d1:54:c0:1f: 26,,False,unknown,False
+64:d1:54:c0:24: b4,,False,unknown,False
+64:d1:54:c0:1e: b4,,False,unknown,False
+64:d1:54:c0:22: ec,,False,unknown,False
+64:d1:54:c0:0с: 24,,False,unknown,False
+64:d1:54:e8:81: f6,,False,unknown,False
+64:d1:54:db:f2:80,,True,Routerboard.com,False
+64:d1:54:e8:7e:00,,True,Routerboard.com,False
+64:d1:54:7c:2b:db,,True,Routerboard.com,False
+cc:20:e0:e8:d4:60,,True,unknown,False
+64:d1:54:e8:7c:80,,True,Routerboard.com,False
+64:d1:54:c0:1e:fc,,True,Routerboard.com,False
+64:d1:54:c0:1f:1a,,True,Routerboard.com,False
+4c:5e:0c:be:ec:c6,,True,Routerboard.com,False
+4c:5e:0c:be:ee:5b,,True,Routerboard.com,False
+2c:c8:1b:64:04:f1,,True,Routerboard.com,False
+64:d1:54:7c:2d:31,,True,Routerboard.com,False
+4с:5e:0c:be:ee:60,,False,unknown,False
+64:d1:54:c4:92:70,,True,Routerboard.com,False
+78:9a:18:26:96:3f,,True,Routerboard.com,False
+78:9a:18:21:9d:2f,,True,Routerboard.com,False
+64:d1:54:c0:23:10,,True,Routerboard.com,False
+64:d1:54:c0:24:a8,,True,Routerboard.com,False
+78:9a:18:29:44:e3,,True,Routerboard.com,False
+4c:5e:0c:be:ee:58,,True,Routerboard.com,False
+48:a9:8a:64:45:11,,True,Routerboard.com,False
+48:a9:8a:64:44:57,,True,Routerboard.com,False
+48:a9:8a:64:43:22,,True,Routerboard.com,False
+48:a9:8a:64:43:09,,True,Routerboard.com,False
+48:a9:8a:64:44:07,,True,Routerboard.com,False
+f4:1e:57:14:42:e5,,True,Routerboard.com,False
+f4:1e:57:14:3f:6d,,True,Routerboard.com,False
+f4:1e:57:14:3f:2d,,True,Routerboard.com,False
+f4:1e:57:cf:28:64,,True,Routerboard.com,False
+00:1d:70:c7:2f:ff,,True,"Cisco Systems, Inc",False
+00:21:d8:68:c8:ff,,True,"Cisco Systems, Inc",False
+00:19:e7:9c:4b:bf,,True,"Cisco Systems, Inc",False
+00:1f:ca:43:97:7f,,True,"Cisco Systems, Inc",False
+00:21:d8:68:8d:ff,,True,"Cisco Systems, Inc",False
+00:23:5e:ec:f2:bf,,True,"Cisco Systems, Inc",False
+00:1b:d5:e5:86:00,,True,"Cisco Systems, Inc",False
+00:1e:4a:73:a8:c0,,True,"Cisco Systems, Inc",False
+00:17:e0:d0:0e:c0,,True,"Cisco Systems, Inc",False
+c4:64:13:43:c8:40,,True,"Cisco Systems, Inc",False
+00:16:c7:2a:b7:00,,True,"Cisco Systems, Inc",False
+00:21:a1:dc:35:80,,True,"Cisco Systems, Inc",False
+9c:4e:20:46:ff:80,,True,"Cisco Systems, Inc",False
+00:1b:0c:98:ae:80,,True,"Cisco Systems, Inc",False
+00:1b:0c:54:07:80,,True,"Cisco Systems, Inc",False
+00:1b:2a:62:c1:00,,True,"Cisco Systems, Inc",False
+00:1b:2a:62:b2:80,,True,"Cisco Systems, Inc",False
+00:1e:bd:c5:ea:80,,True,"Cisco Systems, Inc",False
+d0:d0:fd:6d:5f:00,,True,"Cisco Systems, Inc",False
+00:21:a1:84:40:80,,True,"Cisco Systems, Inc",False
+00:21:a1:02:7a:80,,True,"Cisco Systems, Inc",False
+00:22:91:40:1b:80,,True,"Cisco Systems, Inc",False
+00:21:d7:98:c8:c0,,True,"Cisco Systems, Inc",False
+00:25:83:52:b7:80,,True,"Cisco Systems, Inc",False
+04:fe:7f:d8:40:00,,True,"Cisco Systems, Inc",False
+44:2b:03:38:11:80,,True,"Cisco Systems, Inc",False
+00:0a:f4:b5:6c:40,,True,"Cisco Systems, Inc",False
+00:12:01:3b:e4:00,,True,"Cisco Systems, Inc",False
+00:0e:83:a3:26:40,,True,"Cisco Systems, Inc",False
+00:17:0e:59:34:40,,True,"Cisco Systems, Inc",False
+00:15:2b:c7:97:c0,,True,"Cisco Systems, Inc",False
+00:15:c6:8e:91:00,,True,"Cisco Systems, Inc",False
+00:15:2b:8d:17:c0,,True,"Cisco Systems, Inc",False
+00:17:94:75:76:80,,True,"Cisco Systems, Inc",False
+00:16:c8:18:bc:40,,True,"Cisco Systems, Inc",False
+00:17:0e:4d:98:80,,True,"Cisco Systems, Inc",False
+00:15:2b:5f:b5:c0,,True,"Cisco Systems, Inc",False
+00:19:56:09:49:00,,True,"Cisco Systems, Inc",False
+00:08:30:24:b1:e8,,True,"Cisco Systems, Inc",False
+c0:4a:00:8d:62:1a,,True,"TP-LINK TECHNOLOGIES CO.,LTD.",False
+00:11:20:ec:8a:00,,True,"Cisco Systems, Inc",False
+b4:fb:e4:50:cf:27,,True,Ubiquiti Inc,False
+f0:29:29:40:44:80,,True,"Cisco Systems, Inc",False
+f0:9f:c2:69:ea:75,,True,Ubiquiti Inc,False
+00:0b:5f:32:37:c0,,True,"Cisco Systems, Inc",False
+00:0b:5f:32:2e:40,,True,"Cisco Systems, Inc",False
+00:0c:85:dc:1f:40,,True,"Cisco Systems, Inc",False
+00:0d:65:32:9c:00,,True,"Cisco Systems, Inc",False
+00:0b:5f:3b:95:c0,,True,"Cisco Systems, Inc",False
+e0:d9:e3:24:8b:40,,True,Eltex Enterprise Ltd.,False
+a0:cf:5b:e5:b3:31,,True,"Cisco Systems, Inc",False
+00:0c:85:dc:1f:40,,True,"Cisco Systems, Inc",False
+00:15:c6:19:f8:00,,True,"Cisco Systems, Inc",False
+00:0c:85:dc:1f:40,,True,"Cisco Systems, Inc",False
+00:14:69:e0:9c:80,,True,"Cisco Systems, Inc",False
+00:14:69:e0:ae:c0,,True,"Cisco Systems, Inc",False
+00:0b:46:04:25:40,,True,"Cisco Systems, Inc",False
+00:0c:85:dc:1f:40,,True,"Cisco Systems, Inc",False
+00:15:63:b0:70:00,,True,"Cisco Systems, Inc",False
+00:15:63:b0:9b:80,,True,"Cisco Systems, Inc",False
+64:9e:f3:ec:96:3f,,True,"Cisco Systems, Inc",False
+50:57:a8:d1:46:bf,,True,"Cisco Systems, Inc",False
+,,False,unknown,False
+70:81:05:64:d1:40,,True,"Cisco Systems, Inc",False
+000e.5e11.3d25,,True,"Raisecom Technology CO., LTD",False
+bc:f1:f2:d4:92:2c,,True,"Cisco Systems, Inc",False
+psz24161rrq,,False,unknown,False
+psz24161rqn,,False,unknown,False
+b8:be:bf:a8:4d:b6,,True,"Cisco Systems, Inc",False
+,,False,unknown,False
+,,False,unknown,False
+,,False,unknown,False
+,,False,unknown,False
+,,False,unknown,False
+e0:d9:e3:c5:b8:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:a4:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:46:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:2e:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:29:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:bb:f2:40,,True,Eltex Enterprise Ltd.,False
+e4:5a:d4:3a:ce:c0,,True,Eltex Enterprise Ltd.,False
+e4:5a:d4:3a:1b:c0,,True,Eltex Enterprise Ltd.,False
+cc:9d:a2:b6:b1:00,,True,Eltex Enterprise Ltd.,False
+f8-f0-82-d1-1c-ed,,True,NAGTECH LLC,False
+e468-a39c-1499,,True,"HUAWEI TECHNOLOGIES CO.,LTD",False
+e0:d9:e3:30:73:80,,True,Eltex Enterprise Ltd.,False
+58:35:d9:94:e5:e6,,True,"Cisco Systems, Inc",False
+e0d9e3cb9e40,,True,Eltex Enterprise Ltd.,False
+e0d9e3cb9040,,True,Eltex Enterprise Ltd.,False
+54:78:1a:cb:23:80,,True,"Cisco Systems, Inc",False
+00:20:d2:42:81:04,,True,"RAD DATA COMMUNICATIONS, LTD.",False
+00:20:d2:42:80:ff,,True,"RAD DATA COMMUNICATIONS, LTD.",False
+00:c0:f6:63:1e:cb,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:fd,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:12:09,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:12:07,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:f4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:fc,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:10:1f,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:ee,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:eb,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f2,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:d4,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f5,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:d0,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:e3,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:f6,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:13:ce,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:11:df,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c5,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:c6,,True,CELAN TECHNOLOGY INC.,False
+00:c0:f6:63:1e:b6,,True,CELAN TECHNOLOGY INC.,False
+00:1c:f9:e6:6c:80,,True,"Cisco Systems, Inc",False
+e8:28:c1:47:24:80,,True,Eltex Enterprise Ltd.,False
+e8:28:c1:64:8c:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:df:c0,,True,Eltex Enterprise Ltd.,False
+e8:28:c1:34:58:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:cb:92:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:cb:9a:80,,True,Eltex Enterprise Ltd.,False
+e0d9e3f50580,,True,Eltex Enterprise Ltd.,False
+3c:61:04:fb:9c:01,,True,Juniper Networks,False
+40:b4:f0:b6:fa:80,,True,Juniper Networks,False
+3c:94:d5:48:2f:c0,,True,Juniper Networks,False
+3c:94:d5:4f:c9:00,,True,Juniper Networks,False
+3c:94:d5:4f:ad:80,,True,Juniper Networks,False
+3c:94:d5:4e:d4:40,,True,Juniper Networks,False
+3c:94:d5:4e:e2:c0,,True,Juniper Networks,False
+e0:d9:e3:cb:8e:40,,True,Eltex Enterprise Ltd.,False
+00:21:56:5e:36:41,,True,"Cisco Systems, Inc",False
+e0:d9:e3:f4:b1:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:91:c0,,True,Eltex Enterprise Ltd.,False
+d4:04:ff:cb:71:20,,True,Juniper Networks,False
+c0:03:80:0e:30:00,,True,Juniper Networks,False
+e0:d9:e3:ae:c5:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a1:09:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:с2:40,,False,unknown,False
+e0:d9:e3:c4:с6:с0,,False,unknown,False
+e0:d9:e3:c5:05:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:8f:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:1f:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:e9:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:cd:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:ca:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:10:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:5c:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f2:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:a4:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:ca:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:85:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:e6:97:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b8:32:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:f0:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:23:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:09:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c4:ec:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ed:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a8:76:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a8:67:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ec:9b:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:6b:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a6:8d:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a6:9b:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a7:08:40,,True,Eltex Enterprise Ltd.,False
+a8-f9-4b-9b-49-40,,True,Eltex Enterprise Ltd.,False
+a8-f9-4b-9b-67-c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:9c:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:85:20:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:a5:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:9b:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:37:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:6d:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:a7:4b:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:8c:33:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:8c:77:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:95:a1:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:f0:ed:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ee:20:00,,True,Eltex Enterprise Ltd.,False
+e4:5a:d4:2d:e5:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:35:fc:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ec:8c:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:e9:5b:40,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:fe:bf:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:ea:75:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:32:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:35:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:20:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:1a:0c,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:34:30:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:9b:77:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:fa:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a9:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a8:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:b4:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:84:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:f4:00,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:fb:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:e6:c0,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:fc:80,,True,Eltex Enterprise Ltd.,False
+a8:f9:4b:2f:ec:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:8e:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:bb:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:a3:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:8f:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:70:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b3:0f:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:4a:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:a3:be:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:b2:29:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ee:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f0:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ce:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:fe:80,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:d2:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:e0:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f0:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:a2:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:fa:00,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0a:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:af:58:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:ed:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c5:f5:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:08:40,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0d:c0,,True,Eltex Enterprise Ltd.,False
+e0:d9:e3:c6:0d:80,,True,Eltex Enterprise Ltd.,False
+00:15:2b:b8:34:00,,True,"Cisco Systems, Inc",False

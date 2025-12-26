@@ -1,38 +1,20 @@
-FROM python:3.11-slim AS builder
+# Dockerfile
+FROM python:3.10-slim
 
-# Установка uv (лучше бинарник, но pip тоже работает)
-RUN pip install --no-cache-dir uv
+WORKDIR /app
 
-# Копируем pyproject.toml и uv.lock
-COPY pyproject.toml uv.lock ./
+# Установка зависимостей
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
-# Создаём виртуальное окружение
-RUN uv venv /opt/venv
-ENV PATH="/opt/venv/bin:$PATH"
-
-
-# Копируем исходный код
+# Копируем код
 COPY . .
 
-# Устанавливаем локальный пакет (без зависимостей — они уже установлены)
-RUN uv pip install --no-deps --no-cache-dir .
+# Создаём директории для данных
+RUN mkdir -p data/input data/cleaned
 
-# Финальный образ
-FROM python:3.11-slim
+# Экспорт порта
+EXPOSE 8000
 
-# Создаём непривилегированного пользователя
-RUN adduser --disabled-password appuser
-USER appuser
-
-# Копируем виртуальное окружение
-COPY --from=builder /opt/venv /opt/venv
-ENV PATH="/opt/venv/bin:$PATH"
-
-# Рабочая директория
-WORKDIR /app
-COPY --from=builder --chown=appuser . .
-
-# Проверка (опционально)
-RUN python -c "import pandas" || (echo 'Import failed' && exit 1)
-
-CMD ["python", "main.py"]
+# Запуск приложения
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
